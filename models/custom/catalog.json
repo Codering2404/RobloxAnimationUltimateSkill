@@ -2111,8 +2111,8 @@
    "source": "Robloxassetsforanimations (see models/custom/SOURCES.md)"
   },
   {
-   "id": "env_unidentified_pack_02",
-   "file": "models/custom/environments/env_unidentified_pack_02.glb",
+   "id": "env_food",
+   "file": "models/custom/environments/env_food.glb",
    "type": "environment",
    "type_guessed": false,
    "front": "+z",
@@ -2364,8 +2364,8 @@
    "source": "Robloxassetsforanimations (see models/custom/SOURCES.md)"
   },
   {
-   "id": "prop_unidentified_16",
-   "file": "models/custom/props/prop_unidentified_16.glb",
+   "id": "prop_xbox_console",
+   "file": "models/custom/props/prop_xbox_console.glb",
    "type": "prop",
    "type_guessed": false,
    "front": "+z",
@@ -2375,8 +2375,8 @@
    "source": "Robloxassetsforanimations (see models/custom/SOURCES.md)"
   },
   {
-   "id": "prop_unidentified_17",
-   "file": "models/custom/props/prop_unidentified_17.glb",
+   "id": "prop_xbox_controller",
+   "file": "models/custom/props/prop_xbox_controller.glb",
    "type": "prop",
    "type_guessed": false,
    "front": "+z",

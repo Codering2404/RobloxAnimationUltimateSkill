@@ -18,7 +18,7 @@ Renamed from the Robloxassetsforanimations repo. The original names are kept her
 | low_poly_school.glb | models/custom/environments/env_school.glb |
 | surveillance_room.glb | models/custom/environments/env_surveillance_room.glb |
 | low-poly_laboratoryCC.glb | models/custom/environments/env_laboratory_with_walker.glb |
-| Animations2.glb | models/custom/environments/env_unidentified_pack_02.glb |
+| Animations2.glb | models/custom/environments/env_food.glb |
 | Animations3.glb | models/custom/environments/env_transport_pack_03.glb |
 | Animations4.glb | models/custom/environments/env_building_pack_04.glb |
 | animatios5.glb | models/custom/environments/env_medieval_houses_pack.glb |
@@ -27,8 +27,8 @@ Renamed from the Robloxassetsforanimations repo. The original names are kept her
 | Animations9.glb | models/custom/environments/env_business_buildings_pack.glb |
 | Animations13.glb | models/custom/environments/env_glass_block_pack.glb |
 | Animations1.glb | models/custom/props/prop_vending_machine.glb |
-| animations16.glb | models/custom/props/prop_unidentified_16.glb |
-| Animations17.glb | models/custom/props/prop_unidentified_17.glb |
+| animations16.glb | models/custom/props/prop_xbox_console.glb |
+| Animations17.glb | models/custom/props/prop_xbox_controller.glb |
 | animations18.glb | models/custom/props/prop_tv.glb |
 | button.glb | models/custom/props/prop_button.glb |
 | green_button.glb | models/custom/props/prop_button_green.glb |
