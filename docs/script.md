@@ -1,5 +1,7 @@
 # Script rules (blocky stories)
 
+Before writing a script, read `references/story-structure.md` (beats and rhythm) and `references/hooks-and-titles.md` (title and hook). They are patterns measured from real examples: use the patterns, never the text.
+
 Never name a game, a game platform or any brand in a title, a line, a sign or on-screen text.
 
 ## 0. Whose story is it?

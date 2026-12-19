@@ -66,6 +66,7 @@ Do the steps in order. A step marked **STOP** ends your turn: show the thing, as
 
 - `docs/skill/`: the step-by-step instructions above (setup, story, voice, voice keys, plan, extras, build, render, settings, troubleshooting).
 - `docs/playbook.md`: how the most-viewed shorts are directed (faces, poses, framing per kind of line, places, pace). Read it before planning shots.
+- `references/`: measured patterns for writing a script: `story-structure.md` (beats, rhythm, turn), `hooks-and-titles.md` (title formulas), `yt-vs-ig.md` (Shorts vs Reels). Read them in steps 2 and 3, only.
 - `docs/script.md`: how to write the story (seven shapes; F, family comedy, is the default; G is the chant trend). `docs/examples.md`: finished scripts.
 - `docs/town-story.md`, `docs/town-story-examples.md`: the town-rule story method ("In this town…"), built in: no second skill to install.
 - `docs/look.md`: pacing, shots, acting, captions and sound, measured from viral shorts; v4.0 adds "Motion" (anticipation, overshoot, lean, life signs).

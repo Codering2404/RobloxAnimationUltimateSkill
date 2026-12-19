@@ -17,5 +17,7 @@ For a town-rule story ("In this town…", shape A), follow `docs/town-story.md` 
 
 ### 3. Script (STOP)
 
+Before writing, read `references/story-structure.md` (the beat sheet, the sentence rhythm and the turn, measured from real examples) and, for the title, `references/hooks-and-titles.md`. Use their proportions and rhythm for the length they want. Copy no story, line, name or joke from them.
+
 Write it for the length they want (default 45 s; shape F: words = seconds × 5, other shapes × 4.3). For a short one (15–25 s) use the premise + two proofs + one encounter with a roast + the twist: 5–9 lines. Show plain lines with the title and the word count, and ask: "Change anything, or shall I voice it?"
 
