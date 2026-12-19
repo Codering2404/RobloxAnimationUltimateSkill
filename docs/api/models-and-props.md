@@ -19,3 +19,18 @@ The look of the viral shorts comes from real modelled things, so every story get
 - **Trees between the camera and a set:** `w.clearTrees(x0, x1, z0, z1)` hides every tree inside that box. Check the stills for leaves across a face or a roof.
 - **Small animals and props** come at real size (a pigeon is under 1 stud): give them a size with `model(id, { height: 2.6 })`.
 
+
+## Clips: animations inside a .glb (playClip)
+A `.glb` can carry its own animation clips. `loadModels` keeps them, and `playClip` plays one at a time `t` seconds in:
+```js
+await loadModels(['char_km_boss_idle'])                 // in create()
+const kid = model('char_km_boss_idle', { height: 5.2 }); scene.add(kid)
+clipNames(kid)                                           // ['Idle']
+playClip(kid, 'Idle', d.u)                               // in update(): the pose at this moment of the shot
+```
+- **Stateless:** the same `t` always gives the same pose, so any frame can be drawn alone (like the rest of the engine). Pass the time from the shot (`d.u`, or `raw`).
+- `{ loop: false }` plays once and stops on the last frame. Default: loops.
+- `clipBinds(model, name)` says how many of the clip's bones were found in the model (`matched` of `total`). **0 means the clip moves nothing on that model**: it was made for another rig.
+- **Rigs matter.** A Mixamo clip (bones `mixamorig:*`) moves only a model with a Mixamo rig. Models in `models/custom/characters/` have their own bones: `char_km_boss_idle` has its own `Idle` clip and binds fully. The Mixamo clips need a Mixamo-rigged character.
+- Tested: the bones move with `t`, repeat is exact, a missing clip name is refused with the list of clips in the file.
+- Not yet: a story `does` that plays a clip by name. For now the scene calls `playClip` itself.
