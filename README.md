@@ -4,15 +4,21 @@ The roblox-shorts skill (version 4.0) with the owner's own 3D models.
 
 ## Layout
 
-- `SKILL.md`: the skill entry point (the flow, the hard rules, the defaults).
-- `api.md`, `look.md`, `playbook.md`, `script.md`, `engagement-loop.md`, `town-story.md`: the rules and references the skill reads.
-- Engine and render code (`render.mjs`, `voice.mjs`, `soundtrack.mjs`, `engine.js`, `classic.js`, ...), `story.json` (the example video), `VERSION`.
-- `audio/numbers.mp3`: the default music (story.json `"music"`, volume 0.12).
-- `models/custom/`: the owner's `.glb` models, indexed by `models/custom/catalog.json`
-  (id, file, type, height in studs for characters, scale, front `+z`). Read the catalog before any Polyfork or Shuriken search.
+- `SKILL.md`: the skill entry point (the flow, the hard rules, the defaults). `VERSION`: 4.0.0.
+- `docs/`: the rules the skill reads: `api.md`, `look.md`, `playbook.md`, `script.md`, `engagement-loop.md`, `town-story.md`, `town-story-examples.md`, `examples.md`, `DIRECTING.md`.
+- `*.mjs` at the root: the command-line tools (`voice.mjs`, `render.mjs`, `setup.mjs`, `pf.mjs`, `sk.mjs`, `character.mjs`, `plan-scene.mjs`, `mouth.mjs`, `lists.mjs`, `taste.mjs`, `genre.mjs`, ...). `engine.js` is the root engine entry.
+- `lib/`: `ffmpeg.mjs`, `util.js`, `kit2d.js`, `kit3d.js`; `lib/blocky/`: the engine modules (`index.js` is the library the scenes import).
+- `audio/`: `numbers.mp3` (default music, volume 0.12), `bg.mp3`, the sound code (`sfx.mjs`, `sfx-plan.mjs`, `sfx-mix.mjs`, `soundtrack.mjs`, `dsp.mjs`, `instruments.mjs`) and `sfx-kit/` (the sound effects).
+- `faces/`: the face pack (`eyes-*.png`, `mouth-*.png`, `decal-*.png`, `pack.json`).
+- `textures/`: surface textures (`*.jpg` with `_n` normal maps), `sky/day.hdr`, `trees/` (cut-out trees).
+- `fonts/`: Montserrat and Lilita One, Patrick Hand (captions and text).
+- `kits/`: the furniture models (`.gltf` + `.bin`).
+- `models/custom/`: the owner's own `.glb` models, indexed by `models/custom/catalog.json` (id, file, type, height in studs for characters, scale, front `+z`). Read it before any Polyfork or Shuriken search.
+- `outfits/`: the avatar outfit catalog (`catalog.json`). `hair/`: hair models index. `data`-like files at the root: `shuriken.json` (free kit list), `outfit.json`, `story.json` (the example video).
+- `licenses/`: the licences of the bundled fonts and assets.
 
 ## Notes
 
-- The model types in `catalog.json` are guessed from names and size (`type_guessed: true`). Confirm each one, and mark characters, so they can be scaled to 5.2 studs.
-- The engine's rounded bodies and round head are not changed yet; see `api.md`, "Square characters".
-- Some engine paths (`/models/`, `/hair/`, `/vehicles/`) expect folders that this repo does not ship. Wire them up before relying on a model from `models/custom/`.
+- Model types in `models/custom/catalog.json` are guessed from names and size (`type_guessed: true`). Confirm each one, and mark characters, so they can be scaled to 5.2 studs.
+- The engine's rounded bodies and round head are not changed yet; see `docs/api.md`, "Square characters".
+- Files the code loads but this repo does not ship yet: `faces/catalog.json`, `kits/index.json`, `models/index.json` (made by `pf.mjs`), `vehicles/car.glb` and `vehicles/kenney/`. Without them the engine uses its built-in boxes for those parts.
