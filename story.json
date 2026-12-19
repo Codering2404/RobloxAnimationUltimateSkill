@@ -217,13 +217,6 @@
       "shots": [
         {
           "on": 0,
-          "frame": "insert",
-          "who": "thing",
-          "text": "A DOCUMENTARY ABOUT SNAILS PART 7",
-          "does": "The cinema sign lights up: A DOCUMENTARY ABOUT SNAILS, PART 7"
-        },
-        {
-          "on": "documentaries",
           "frame": "wide",
           "who": [
             "man",
@@ -231,7 +224,14 @@
             "k3"
           ],
           "face": "frown",
-          "does": "Man and two kids sit in red seats, staring at the screen"
+          "does": "Man and two kids sit in red seats, facing the screen"
+        },
+        {
+          "on": "shows",
+          "frame": "insert",
+          "who": "thing",
+          "text": "A DOCUMENTARY\nABOUT SNAILS\nPART 7",
+          "does": "The cinema sign lights up: A DOCUMENTARY ABOUT SNAILS, PART 7"
         }
       ]
     },
