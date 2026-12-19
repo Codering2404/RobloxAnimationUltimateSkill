@@ -119,11 +119,15 @@
         },
         {
           "on": "grape",
-          "frame": "insert",
-          "who": "thing",
-          "does": "A tiny balloon the size of a grape floats out of Pia's mouth",
-          "thing": "yellow balloon",
-          "owner": "pia"
+          "frame": "wide",
+          "who": [
+            "pia"
+          ],
+          "face": "happy",
+          "does": "Pia giggles, a yellow balloon the size of a grape floating by her face",
+          "has": [
+            "yellow balloon"
+          ]
         }
       ]
     },
@@ -136,12 +140,16 @@
       "shots": [
         {
           "on": 0,
-          "frame": "low",
+          "frame": "wide",
           "who": [
-            "man"
+            "man",
+            "pia"
           ],
-          "does": "Man laughs hard, arms out",
-          "face": "happy"
+          "face": "happy",
+          "does": "Man laughs in the street, a red balloon in his hand",
+          "has": [
+            "red balloon"
+          ]
         },
         {
           "on": "lift",
@@ -338,11 +346,15 @@
         },
         {
           "on": "everything",
-          "frame": "insert",
-          "who": "thing",
-          "does": "A yellow balloon bobs above Pia",
-          "thing": "yellow balloon",
-          "owner": "pia"
+          "frame": "wide",
+          "who": [
+            "pia"
+          ],
+          "face": "happy",
+          "does": "Pia laughs, a yellow balloon floating above her",
+          "has": [
+            "yellow balloon"
+          ]
         }
       ]
     },
@@ -496,19 +508,27 @@
       "shots": [
         {
           "on": 0,
+          "frame": "wide",
+          "who": [
+            "chief"
+          ],
+          "face": "frown",
+          "does": "Fire chief points up at the tower, holding a ladder",
+          "has": [
+            "ladder"
+          ]
+        },
+        {
+          "on": "feet",
           "frame": "medium",
           "who": [
             "chief"
           ],
-          "does": "Fire chief shouts up at the tower",
-          "face": "frown"
-        },
-        {
-          "on": "60",
-          "frame": "insert",
-          "who": "thing",
-          "does": "A ladder reaching up the tower",
-          "thing": "ladder"
+          "face": "frown",
+          "does": "Fire chief shouts up at the tower, ladder in his arms",
+          "has": [
+            "ladder"
+          ]
         }
       ]
     },
@@ -527,6 +547,15 @@
           ],
           "face": "scared",
           "does": "Pia at the top of the clock tower, arms flailing"
+        },
+        {
+          "on": "200",
+          "frame": "top",
+          "who": [
+            "pia"
+          ],
+          "face": "scared",
+          "does": "Pia far up on the tower, seen from above, arms out"
         }
       ]
     }

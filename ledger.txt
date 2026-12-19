@@ -42,7 +42,7 @@ line 14 at the clock tower: "Pia laughed so hard she went up past the roofs and 
   things: (none)
 line 15 at the clock tower: ""Our ladder is 60 feet," the fire chief said."
   people: (no blocking)
-  things: ladder down (chief)
+  things: ladder HELD by chief
 line 16 at the clock tower: ""She's at 200.""
   people: (no blocking)
-  things: ladder down (chief); clock down (pia)
+  things: ladder HELD by chief; clock down (pia)
