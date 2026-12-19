@@ -314,7 +314,8 @@
             "kid"
           ],
           "does": "Kid's deadpan stare at the camera",
-          "face": "neutral"
+          "face": "neutral",
+          "has": [{ "thing": "dancer", "model": "char_x_bot", "clip": "pointing_forward", "hold": false }]
         },
         {
           "on": "3",
