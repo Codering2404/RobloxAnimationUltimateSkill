@@ -281,7 +281,7 @@
           "does": "Kid's eyes narrow, deadpan"
         },
         {
-          "on": "serious",
+          "on": "school",
           "frame": "medium",
           "who": [
             "kid"
@@ -423,7 +423,7 @@
       "shots": [
         {
           "on": 0,
-          "frame": "medium",
+          "frame": "wide",
           "who": [
             "man"
           ],
@@ -518,12 +518,10 @@
       "shots": [
         {
           "on": 0,
-          "frame": "wide",
-          "who": [
-            "pia"
-          ],
-          "face": "scared",
-          "does": "Pia at the top of the clock tower, arms flailing"
+          "frame": "insert",
+          "thing": "height sign",
+          "text": "200",
+          "does": "A sign on the tower reads 200 feet, the height Pia is stuck at"
         }
       ]
     }
