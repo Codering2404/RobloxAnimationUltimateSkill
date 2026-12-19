@@ -1,0 +1,403 @@
+{
+  "_about": "Story actions mapped to the 50 Mixamo clips in this folder. Each file holds one clip; the clip is named 'Armature|mixamo.com|Layer0'. They move ONLY a model with a Mixamo rig (bones mixamorig:*), e.g. char_x_bot. Use loadMixamoClip(model, 'silly_dancing') then playClip(model, 'silly_dancing', d.u). Review the 'action' column before wiring them to stories.",
+  "clip_name_in_file": "Armature|mixamo.com|Layer0",
+  "clips": {
+    "silly_dancing": {
+      "file": "anim_silly_dancing.glb",
+      "action": "dance",
+      "aliases": [
+        "dance",
+        "silly dance",
+        "dancing"
+      ]
+    },
+    "rumba_dancing": {
+      "file": "anim_rumba_dancing.glb",
+      "action": "dance",
+      "aliases": [
+        "rumba",
+        "slow dance"
+      ]
+    },
+    "pointing_forward": {
+      "file": "anim_pointing_forward.glb",
+      "action": "point",
+      "aliases": [
+        "point",
+        "pointing"
+      ]
+    },
+    "falling": {
+      "file": "anim_falling.glb",
+      "action": "fall",
+      "aliases": [
+        "fall",
+        "falls",
+        "tumble"
+      ]
+    },
+    "jump": {
+      "file": "anim_jump.glb",
+      "action": "jump",
+      "aliases": [
+        "jump",
+        "hop"
+      ]
+    },
+    "jumping_down": {
+      "file": "anim_jumping_down.glb",
+      "action": "jump down",
+      "aliases": [
+        "jump down",
+        "drop down"
+      ]
+    },
+    "angry": {
+      "file": "anim_angry.glb",
+      "action": "angry",
+      "aliases": [
+        "angry",
+        "mad",
+        "rage"
+      ]
+    },
+    "angry_gesture": {
+      "file": "anim_angry_gesture.glb",
+      "action": "scold",
+      "aliases": [
+        "scold",
+        "wag finger"
+      ]
+    },
+    "laughing_sitting": {
+      "file": "anim_sitting_laughing.glb",
+      "action": "laugh sitting",
+      "aliases": [
+        "laugh sitting"
+      ]
+    },
+    "clapping": {
+      "file": "anim_clapping.glb",
+      "action": "clap",
+      "aliases": [
+        "clap",
+        "applaud"
+      ]
+    },
+    "hand_raising": {
+      "file": "anim_hand_raising.glb",
+      "action": "raise hand",
+      "aliases": [
+        "raise hand",
+        "hand up"
+      ]
+    },
+    "praying": {
+      "file": "anim_praying.glb",
+      "action": "pray",
+      "aliases": [
+        "pray",
+        "beg"
+      ]
+    },
+    "kiss": {
+      "file": "anim_kiss.glb",
+      "action": "kiss",
+      "aliases": [
+        "kiss",
+        "blow kiss"
+      ]
+    },
+    "thankful": {
+      "file": "anim_thankful.glb",
+      "action": "thank",
+      "aliases": [
+        "thank",
+        "grateful"
+      ]
+    },
+    "taunt": {
+      "file": "anim_taunt.glb",
+      "action": "taunt",
+      "aliases": [
+        "taunt",
+        "mock"
+      ]
+    },
+    "telling_a_secret": {
+      "file": "anim_telling_a_secret.glb",
+      "action": "whisper",
+      "aliases": [
+        "whisper",
+        "secret"
+      ]
+    },
+    "thumbs_up_sitting": {
+      "file": "anim_sitting_thumbs_up.glb",
+      "action": "thumbs up",
+      "aliases": [
+        "thumbs up",
+        "approve"
+      ]
+    },
+    "dismissing_gesture": {
+      "file": "anim_dismissing_gesture.glb",
+      "action": "dismiss",
+      "aliases": [
+        "dismiss",
+        "wave off"
+      ]
+    },
+    "punching": {
+      "file": "anim_punching.glb",
+      "action": "punch",
+      "aliases": [
+        "punch",
+        "hit"
+      ]
+    },
+    "zombie_punching": {
+      "file": "anim_zombie_punching.glb",
+      "action": "punch wild",
+      "aliases": [
+        "zombie punch"
+      ]
+    },
+    "baseball_hit": {
+      "file": "anim_baseball_hit.glb",
+      "action": "swing bat",
+      "aliases": [
+        "bat swing",
+        "baseball"
+      ]
+    },
+    "push": {
+      "file": "anim_push.glb",
+      "action": "push",
+      "aliases": [
+        "push",
+        "shove"
+      ]
+    },
+    "shoved_reaction_with_spin": {
+      "file": "anim_shoved_reaction_with_spin.glb",
+      "action": "stumble back",
+      "aliases": [
+        "stumble",
+        "shoved"
+      ]
+    },
+    "smash": {
+      "file": "anim_smash.glb",
+      "action": "smash",
+      "aliases": [
+        "smash",
+        "slam"
+      ]
+    },
+    "throw": {
+      "file": "anim_throw.glb",
+      "action": "throw",
+      "aliases": [
+        "throw",
+        "toss"
+      ]
+    },
+    "swinging": {
+      "file": "anim_swinging.glb",
+      "action": "swing",
+      "aliases": [
+        "swing"
+      ]
+    },
+    "sword_fight_one": {
+      "file": "anim_sword_fight_one.glb",
+      "action": "sword fight",
+      "aliases": [
+        "sword fight",
+        "fight"
+      ]
+    },
+    "stable_sword_outward_slash": {
+      "file": "anim_stable_sword_outward_slash.glb",
+      "action": "slash",
+      "aliases": [
+        "slash",
+        "sword"
+      ]
+    },
+    "capoeira": {
+      "file": "anim_capoeira.glb",
+      "action": "kick dance",
+      "aliases": [
+        "capoeira",
+        "kick"
+      ]
+    },
+    "dodging": {
+      "file": "anim_dodging.glb",
+      "action": "dodge",
+      "aliases": [
+        "dodge",
+        "duck"
+      ]
+    },
+    "defeated": {
+      "file": "anim_defeated.glb",
+      "action": "defeat",
+      "aliases": [
+        "defeat",
+        "lose"
+      ]
+    },
+    "dying": {
+      "file": "anim_dying.glb",
+      "action": "faint",
+      "aliases": [
+        "faint",
+        "dies"
+      ]
+    },
+    "dying_2": {
+      "file": "anim_dying_2.glb",
+      "action": "collapse",
+      "aliases": [
+        "collapse",
+        "drop dead"
+      ]
+    },
+    "lying_down": {
+      "file": "anim_lying_down.glb",
+      "action": "lie down",
+      "aliases": [
+        "lie down",
+        "lying"
+      ]
+    },
+    "low_crawl": {
+      "file": "anim_low_crawl.glb",
+      "action": "crawl",
+      "aliases": [
+        "crawl",
+        "sneak"
+      ]
+    },
+    "sitting": {
+      "file": "anim_sitting.glb",
+      "action": "sit",
+      "aliases": [
+        "sit",
+        "sitting"
+      ]
+    },
+    "hanging_idle": {
+      "file": "anim_hanging_idle.glb",
+      "action": "hang",
+      "aliases": [
+        "hang",
+        "dangle"
+      ]
+    },
+    "climbing": {
+      "file": "anim_climbing.glb",
+      "action": "climb",
+      "aliases": [
+        "climb"
+      ]
+    },
+    "climbing_ladder": {
+      "file": "anim_climbing_ladder.glb",
+      "action": "climb ladder",
+      "aliases": [
+        "ladder",
+        "climb ladder"
+      ]
+    },
+    "swimming": {
+      "file": "anim_swimming.glb",
+      "action": "swim",
+      "aliases": [
+        "swim"
+      ]
+    },
+    "floating": {
+      "file": "anim_floating.glb",
+      "action": "float",
+      "aliases": [
+        "float",
+        "hover"
+      ]
+    },
+    "drinking": {
+      "file": "anim_drinking.glb",
+      "action": "drink",
+      "aliases": [
+        "drink",
+        "sip"
+      ]
+    },
+    "gaming": {
+      "file": "anim_gaming.glb",
+      "action": "play games",
+      "aliases": [
+        "gaming",
+        "play"
+      ]
+    },
+    "swagger_walk": {
+      "file": "anim_swagger_walk.glb",
+      "action": "walk cool",
+      "aliases": [
+        "swagger",
+        "strut"
+      ]
+    },
+    "female_walk": {
+      "file": "anim_female_walk.glb",
+      "action": "walk",
+      "aliases": [
+        "walk female"
+      ]
+    },
+    "old_man_walk": {
+      "file": "anim_old_man_walk.glb",
+      "action": "walk old",
+      "aliases": [
+        "old walk",
+        "shuffle"
+      ]
+    },
+    "jogging_with_box": {
+      "file": "anim_jogging_with_box.glb",
+      "action": "carry run",
+      "aliases": [
+        "carry",
+        "run with box"
+      ]
+    },
+    "quick_roll_to_run": {
+      "file": "anim_quick_roll_to_run.glb",
+      "action": "roll to run",
+      "aliases": [
+        "roll",
+        "get up running"
+      ]
+    },
+    "fireball": {
+      "file": "anim_fireball.glb",
+      "action": "cast",
+      "aliases": [
+        "cast",
+        "fireball"
+      ]
+    },
+    "being_strangled": {
+      "file": "anim_being_strangled.glb",
+      "action": "strangled",
+      "aliases": [
+        "strangled",
+        "choked"
+      ]
+    }
+  }
+}
