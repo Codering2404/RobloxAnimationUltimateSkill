@@ -423,7 +423,7 @@
       "shots": [
         {
           "on": 0,
-          "frame": "wide",
+          "frame": "face",
           "who": [
             "man"
           ],
