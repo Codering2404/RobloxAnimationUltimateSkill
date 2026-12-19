@@ -10,6 +10,7 @@ The engine's rules decide everything (where people stand, the camera, timing, li
     "keys": [ { "t": 0.25, "armR": [138, -24], "head": [4, 0, 0] }, { "t": 0.4, "armR": [126, -24] } ] } }
   ```
   Degrees per channel: `armL`/`armR`/`legL`/`legR` = [forward, out] (forward 150 = arm up at the face, 90 = straight ahead; out negative = across the body), `head`/`torso` = [down or lean, turn, tilt], `lift` = studs off the ground. `t` in seconds (0-8). Rest keys at the start and end are added; `repeat` plays the keys again (taps, knocks); `loop: true` keeps it going. Built in already: wave point cheer laugh dance dance2 shrug facepalm clap nod no think cry stomp flex bow scratch salute jacks look.
+- **The owner's own model** (a `.glb` from `models/custom/`, listed in `models/index.json`): `{ "thing": "<word>", "model": "<id>", "clip": "<clip name>", "hold": false }`. The clip plays during that shot (`clipNames` in api.md lists a file's clips). A model that moves nothing on its clip was made for another rig: check `clipBinds`.
 - **A thing** (a balloon, a duck, a trophy): a free model (`node sk.mjs search <words>`), or parts in `"make"`.
   **Every thing a line names must be on screen** (the shovel she digs with, the hole, the chest, what is inside it): list it in the shot's `"has"`.
   The first thing listed goes into the hands when the shot's `does` says they carry it, lift it, hold it up, dig / sweep with it

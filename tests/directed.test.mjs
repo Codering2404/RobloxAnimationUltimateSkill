@@ -58,6 +58,7 @@ const cases = [
   ['a horror story holds faces longer than comedy', (s) => { s.genre = 'horror'; s.beats[1].line = 'Mom said nothing at all, not one single word to him.'; s.beats[1].shots[0].act.mom = [{ on: 0, face: 'stare' }]; s.beats[1].shots = [s.beats[1].shots[0]]; s.beats[1].holds = 1; s.beats[1].how = ['hold']; s.beats[0].shots[1].face.mom = 'stare'; return s }, (r) => r.code === 0],
   ['a hold picture type wants one shot', (s) => { s.beats[0].how = ['hold']; return s }, (r) => r.code !== 0 && /"how" says hold/.test(r.out)],
   ['talk must be someone in the shot', (s) => { s.beats[1].shots[0].talk = 'dad'; return s }, (r) => r.code !== 0 && /"talk": "dad" is not in/.test(r.out)],
+  ['a model with a clip is planned as a model thing', (s) => { s.beats[0].shots[1].has = [{ thing: 'boss', model: 'char_km_boss_idle', clip: 'Idle', hold: false }]; return s }, (r) => r.code === 0 && /wrote scenes/.test(r.out)],
 ]
 let bad = 0
 { // every engine file loads (a stray // comment once swallowed code on a one-line statement)

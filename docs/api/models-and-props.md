@@ -33,4 +33,6 @@ playClip(kid, 'Idle', d.u)                               // in update(): the pos
 - `clipBinds(model, name)` says how many of the clip's bones were found in the model (`matched` of `total`). **0 means the clip moves nothing on that model**: it was made for another rig.
 - **Rigs matter.** A Mixamo clip (bones `mixamorig:*`) moves only a model with a Mixamo rig. Models in `models/custom/characters/` have their own bones: `char_km_boss_idle` has its own `Idle` clip and binds fully. The Mixamo clips need a Mixamo-rigged character.
 - Tested: the bones move with `t`, repeat is exact, a missing clip name is refused with the list of clips in the file.
-- Not yet: a story `does` that plays a clip by name. For now the scene calls `playClip` itself.
+- **In a story:** a shot's `has` entry with the model's id plays its clip while the shot runs:
+  `"has": [{ "thing": "boss", "model": "char_km_boss_idle", "clip": "Idle", "hold": false }]`
+  The id must be in `models/index.json` (run `node build-index.mjs`). `"loop": false` plays the clip once. The model stands where the shot puts a thing (`"at": "front"` works).
