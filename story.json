@@ -230,9 +230,8 @@
           "on": "documentaries",
           "frame": "insert",
           "who": "thing",
-          "does": "A sign: A DOCUMENTARY ABOUT SNAILS, PART 7",
-          "thing": "cinema sign",
-          "text": "A DOCUMENTARY ABOUT SNAILS PART 7"
+          "text": "A DOCUMENTARY ABOUT SNAILS PART 7",
+          "does": "The cinema sign lights up: A DOCUMENTARY ABOUT SNAILS, PART 7"
         }
       ]
     },
@@ -519,7 +518,7 @@
         {
           "on": 0,
           "frame": "insert",
-          "thing": "height sign",
+          "who": "thing",
           "text": "200",
           "does": "A sign on the tower reads 200 feet, the height Pia is stuck at"
         }

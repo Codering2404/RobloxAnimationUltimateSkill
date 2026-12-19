@@ -15,7 +15,7 @@ line 5 at the shop street: "So nobody here laughs."
   things: red balloon down (man); yellow balloon down (pia)
 line 6 at the cinema: "The cinema only shows documentaries."
   people: (no blocking)
-  things: cinema sign down (man)
+  things: (none)
 line 7 at the classroom: "Every classroom has a net."
   people: (no blocking)
   things: (none)
