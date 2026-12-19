@@ -82,3 +82,7 @@ Do the steps in order. A step marked **STOP** ends your turn: show the thing, as
 - The person may not see your files. Deliver stills and the final video as files (`SendUserFile`, or the file output of Manus) and say where they are in plain words.
 - Keys stay in `.env`, which git ignores. Ask for one key at a time, only for the provider they chose.
 - Ask where to render (their computer or Manus) before `node render.mjs video`; the steps are in `docs/skill/render.md`.
+
+## Voice first, always
+
+Before asking the person anything about voice, read `docs/skill/voice.md` in this skill. Only three providers exist here: ElevenLabs (recommended, voice Adam), Fish Audio (its API charges credits separately from any subscription) and the free voice (`--provider free`). Don't name or offer any other provider. Ask whether they want both keys (ElevenLabs and Fish, as a backup) or only the one they choose, and ask only for the keys they pick.
