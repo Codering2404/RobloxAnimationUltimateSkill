@@ -40,6 +40,7 @@ A complete worked example: `scenes/example-comedy.plan.json` (every line of the 
   Write the plan into `story.json` `"places"` (api.md, "The place plan"). Pick a theme (`sunny`, `pastel`, `autumn`, `snow`, `night`) and a seed the history doesn't show.
 - **What happens, line by line:** write each shot's `does` with the words the engine acts out (step 6): who moves where, what they use, what they do, how they feel. Something appearing or vanishing: `appears`, `vanishes`, `poofs`. A note, a sign, a clock, a phone the story mentions: an `insert` shot with its `thing`. Every line should have something happening; never add an event the story doesn't have.
 - **Moods:** which shots go `night`, `danger`, `memory`, `warm` or `cold`.
+- **Missing models:** if a line needs something with no `.glb` in the folder, stop and ask the person for the file (see SKILL.md, Hard rules). Never a stand-in.
 - **The models:** every thing a line names (a sheep, a bus, a locker) is a real free model: from the place's kit, or `node pf.mjs search <words>` then `node pf.mjs get <id>...` (api.md, "Real models"). List them in the place's `"models"`.
 
 **Your own look** (optional): `"look"` in story.json tunes the engine's light, shading and colour; 1 is the engine's own taste and every knob has a safe range (plan-scene refuses outside it):

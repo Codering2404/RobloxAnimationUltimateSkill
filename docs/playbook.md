@@ -54,7 +54,7 @@ Learn the structure. Never reuse a joke, a line or a character from someone else
 
 ## 6. Things carry the story
 - "X happened to an object" → an insert shot of the object alone, 0.6–1.5 s (`d.allowEmpty()`).
-- The punch word of a comeback → a literal insert that proves it (`d.insert('clock' | 'phone' | 'note' | 'sign')`).
+- The punch word of a comeback → a literal insert that proves it (`d.insert('clock' | 'phone' | 'note')`). No sign cards: a sign is a prop someone holds.
 - A silent character "speaks" with a held sign. Phone calls, test papers and name tags are cards.
 - Every thing a line names is in the picture when it is named.
 
@@ -85,7 +85,7 @@ About half the words are quoted speech. Sentences of 3–10 words.
 - Is there a new place every 2–4 lines, and do the places look different?
 - Are close-ups kept for shock, fear and defeat, and is the default medium?
 - Does each list of three get three shots that tighten?
-- Does the punchline get the longest hold and its own proof (an insert, a sign, a reaction)?
+- Does the punchline get the longest hold and its own proof (an insert, a prop, a reaction)?
 - Could someone follow the story with the sound off?
 
 ## 10. Long videos (45 s and more) and series

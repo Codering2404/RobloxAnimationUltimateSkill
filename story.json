@@ -227,11 +227,13 @@
           "does": "Man and two kids sit in red seats, facing the screen"
         },
         {
-          "on": "only",
-          "frame": "insert",
-          "who": "thing",
-          "text": "A DOCUMENTARY\nABOUT SNAILS\nPART 7",
-          "does": "The cinema sign lights up: A DOCUMENTARY ABOUT SNAILS, PART 7"
+          "on": "documentaries",
+          "frame": "medium",
+          "who": [
+            "man"
+          ],
+          "face": "frown",
+          "does": "Man squints at the screen, arms folded"
         }
       ]
     },
@@ -519,10 +521,12 @@
       "shots": [
         {
           "on": 0,
-          "frame": "insert",
-          "who": "thing",
-          "text": "200",
-          "does": "A sign on the tower reads 200 feet, the height Pia is stuck at"
+          "frame": "wide",
+          "who": [
+            "pia"
+          ],
+          "face": "scared",
+          "does": "Pia at the top of the clock tower, arms flailing"
         }
       ]
     }

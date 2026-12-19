@@ -38,6 +38,7 @@ Do the steps in order. A step marked **STOP** ends your turn: show the thing, as
 
 ## Hard rules (read first)
 
+- **Missing model:** if the story needs an object, vehicle or place that is not in the folder (no `.glb` in `models/custom/` and no catalog or kit entry), stop and ask the person for the `.glb` file and the folder to put it in (or offer a catalog item that fits). Never invent a stand-in or a text card for it.
 - **Plan the shots before the scene** (step 5): every beat gets a `place` and `shots` in story.json. The video is refused without them.
 - **Local `.glb` models before any search, square characters, nobody frozen** (version 4.0, "Defaults" above): check `models/custom/catalog.json` first; never add a sphere, cylinder or capsule to a body or head; every shot shows motion.
 - **Only this skill's `render.mjs` makes pictures and video.** Never use Blender, any other 3D program, image generators or your own drawing code instead, not even for a preview. If you can't get our render to work, stop and tell the person the exact error; a picture from another tool is never acceptable.

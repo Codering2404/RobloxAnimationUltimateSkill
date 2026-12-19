@@ -45,4 +45,4 @@ line 15 at the clock tower: ""Our ladder is 60 feet," the fire chief said."
   things: ladder down (chief)
 line 16 at the clock tower: ""She's at 200.""
   people: (no blocking)
-  things: ladder down (chief)
+  things: ladder down (chief); clock down (pia)

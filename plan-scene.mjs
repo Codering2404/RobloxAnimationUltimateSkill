@@ -383,6 +383,8 @@ beats.forEach((b, i) => {
     const prevWho = new Set(i > 0 ? beats[i - 1].shots.flatMap((x) => [].concat(x.who ?? [])) : []), mover = who.find((w) => prevWho.has(w))   // the one who walks in was in the place before (the lunch lady already works in the cafeteria)
     const walkFrom = arrive && j === 0 && mover && prevSp ? (sp.building && prevSp.building === sp.building ? [sp.building, prevSp.room, sp.room] : sp.building && prevSp.city === sp.building ? [sp.building, 'outside', sp.room] : sp.city && prevSp.building === sp.city ? [sp.city, prevSp.room, 'outside'] : null) : null
     const S = { people: [] }
+    if (s.frame === 'insert' && !s.thing && s.text) {   // no sign cards: a line that shows a sign is a close shot of the person who holds it (the text is only the story's words)
+      s = { ...s, frame: 'medium', who: [[].concat(s.owner ?? s.who ?? []).find((w) => w && w !== 'thing') ?? lineWho[0]].filter(Boolean), does: `${s.does ?? ''}`.trim() || 'holds up a sign' }; delete s.text; delete s.owner }
     if (s.frame === 'insert' && s.thing && !PROP_NAMES.includes(String(s.thing).toLowerCase())) {   // an insert of a made thing, a model or a custom component: a close shot of its owner holding it up (inserts draw the built-in props only; this crashed the render)
       s = { ...s, frame: 'medium', who: [[].concat(s.owner ?? s.who ?? []).find((w) => w && w !== 'thing') ?? lineWho[0]].filter(Boolean), has: [...[].concat(s.has ?? []), s.thing], does: /hold|lift|carr/i.test(String(s.does ?? '')) ? s.does : `holds up the ${s.thing}` }; delete s.thing }
     if (s.frame === 'insert') { const owner = [].concat(s.owner ?? s.who ?? []).find((w) => w && w !== 'thing') ?? lineWho[0]
