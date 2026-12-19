@@ -1,0 +1,2667 @@
+{
+ "version": 1,
+ "units": "raw glb units; characters are 5.2 studs tall",
+ "note": "Local .glb models in the repo root (file paths are relative to the repo root: models/custom/). Types are guessed from names and size (type_guessed: true): confirm each one before relying on it.",
+ "models": [
+  {
+   "id": "101279964924486",
+   "file": "models/custom/101279964924486.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.881,
+     -0.764,
+     -0.955
+    ],
+    "max": [
+     0.881,
+     0.764,
+     0.955
+    ]
+   },
+   "size_raw": [
+    1.762,
+    1.527,
+    1.911
+   ],
+   "height_raw": 1.527,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "10644617308",
+   "file": "models/custom/10644617308.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.767,
+     -0.545,
+     -0.769
+    ],
+    "max": [
+     0.767,
+     0.545,
+     0.769
+    ]
+   },
+   "size_raw": [
+    1.535,
+    1.09,
+    1.538
+   ],
+   "height_raw": 1.09,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "10981596225",
+   "file": "models/custom/10981596225.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.686,
+     -0.647,
+     -0.686
+    ],
+    "max": [
+     0.686,
+     0.647,
+     0.686
+    ]
+   },
+   "size_raw": [
+    1.373,
+    1.294,
+    1.372
+   ],
+   "height_raw": 1.294,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "11268431947",
+   "file": "models/custom/11268431947.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.944,
+     -0.79,
+     -0.94
+    ],
+    "max": [
+     0.944,
+     0.79,
+     0.94
+    ]
+   },
+   "size_raw": [
+    1.888,
+    1.579,
+    1.879
+   ],
+   "height_raw": 1.579,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "115860934341949",
+   "file": "models/custom/115860934341949.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.975,
+     -0.762,
+     -0.926
+    ],
+    "max": [
+     0.975,
+     0.762,
+     0.926
+    ]
+   },
+   "size_raw": [
+    1.95,
+    1.524,
+    1.853
+   ],
+   "height_raw": 1.524,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "12254154663",
+   "file": "models/custom/12254154663.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.917,
+     -0.869,
+     -0.855
+    ],
+    "max": [
+     0.917,
+     0.869,
+     0.855
+    ]
+   },
+   "size_raw": [
+    1.835,
+    1.737,
+    1.711
+   ],
+   "height_raw": 1.737,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "12340233084",
+   "file": "models/custom/12340233084.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1.304,
+     -1.768,
+     -1.012
+    ],
+    "max": [
+     1.304,
+     1.768,
+     1.012
+    ]
+   },
+   "size_raw": [
+    2.608,
+    3.535,
+    2.025
+   ],
+   "height_raw": 3.535,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "12342594369",
+   "file": "models/custom/12342594369.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.94,
+     -0.828,
+     -0.893
+    ],
+    "max": [
+     0.94,
+     0.828,
+     0.893
+    ]
+   },
+   "size_raw": [
+    1.88,
+    1.655,
+    1.786
+   ],
+   "height_raw": 1.655,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "12401269941",
+   "file": "models/custom/12401269941.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.944,
+     -0.79,
+     -0.94
+    ],
+    "max": [
+     0.944,
+     0.79,
+     0.94
+    ]
+   },
+   "size_raw": [
+    1.888,
+    1.579,
+    1.879
+   ],
+   "height_raw": 1.579,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "14054714460",
+   "file": "models/custom/14054714460.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1.028,
+     -1.24,
+     -0.757
+    ],
+    "max": [
+     1.028,
+     1.24,
+     0.757
+    ]
+   },
+   "size_raw": [
+    2.057,
+    2.481,
+    1.513
+   ],
+   "height_raw": 2.481,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "14855174896",
+   "file": "models/custom/14855174896.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1.019,
+     -1.351,
+     -1.262
+    ],
+    "max": [
+     1.019,
+     1.351,
+     1.262
+    ]
+   },
+   "size_raw": [
+    2.038,
+    2.703,
+    2.523
+   ],
+   "height_raw": 2.703,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "15394571184",
+   "file": "models/custom/15394571184.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.762,
+     -1.553,
+     -1.072
+    ],
+    "max": [
+     0.762,
+     1.553,
+     1.072
+    ]
+   },
+   "size_raw": [
+    1.524,
+    3.107,
+    2.144
+   ],
+   "height_raw": 3.107,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "15828334167",
+   "file": "models/custom/15828334167.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.975,
+     -0.762,
+     -0.926
+    ],
+    "max": [
+     0.975,
+     0.762,
+     0.926
+    ]
+   },
+   "size_raw": [
+    1.95,
+    1.524,
+    1.853
+   ],
+   "height_raw": 1.524,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "15896152563",
+   "file": "models/custom/15896152563.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.858,
+     -1.36,
+     -0.762
+    ],
+    "max": [
+     0.858,
+     1.36,
+     0.762
+    ]
+   },
+   "size_raw": [
+    1.716,
+    2.72,
+    1.523
+   ],
+   "height_raw": 2.72,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "16081537394",
+   "file": "models/custom/16081537394.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1.106,
+     -0.892,
+     -0.947
+    ],
+    "max": [
+     1.106,
+     0.892,
+     0.947
+    ]
+   },
+   "size_raw": [
+    2.213,
+    1.784,
+    1.893
+   ],
+   "height_raw": 1.784,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "16878193624",
+   "file": "models/custom/16878193624.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.971,
+     -0.733,
+     -0.99
+    ],
+    "max": [
+     0.971,
+     0.733,
+     0.99
+    ]
+   },
+   "size_raw": [
+    1.941,
+    1.467,
+    1.979
+   ],
+   "height_raw": 1.467,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "17266891295",
+   "file": "models/custom/17266891295.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1.034,
+     -0.811,
+     -1.015
+    ],
+    "max": [
+     1.034,
+     0.811,
+     1.015
+    ]
+   },
+   "size_raw": [
+    2.068,
+    1.622,
+    2.03
+   ],
+   "height_raw": 1.622,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "2283903158",
+   "file": "models/custom/2283903158.glb",
+   "type": "environment",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -14.114,
+     -19.221,
+     -16.23
+    ],
+    "max": [
+     14.114,
+     19.221,
+     16.23
+    ]
+   },
+   "size_raw": [
+    28.227,
+    38.442,
+    32.461
+   ],
+   "height_raw": 38.442,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "3780589016",
+   "file": "models/custom/3780589016.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.494,
+     -0.602,
+     -0.597
+    ],
+    "max": [
+     0.494,
+     0.602,
+     0.597
+    ]
+   },
+   "size_raw": [
+    0.988,
+    1.205,
+    1.194
+   ],
+   "height_raw": 1.205,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "4112263885",
+   "file": "models/custom/4112263885.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.798,
+     -0.705,
+     -0.791
+    ],
+    "max": [
+     0.798,
+     0.705,
+     0.791
+    ]
+   },
+   "size_raw": [
+    1.596,
+    1.411,
+    1.582
+   ],
+   "height_raw": 1.411,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "4599157519",
+   "file": "models/custom/4599157519.glb",
+   "type": "environment",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -14.233,
+     -34.921,
+     -16.546
+    ],
+    "max": [
+     14.233,
+     34.921,
+     16.546
+    ]
+   },
+   "size_raw": [
+    28.467,
+    69.842,
+    33.092
+   ],
+   "height_raw": 69.842,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "4829021752",
+   "file": "models/custom/4829021752.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.723,
+     -0.678,
+     -0.736
+    ],
+    "max": [
+     0.723,
+     0.678,
+     0.736
+    ]
+   },
+   "size_raw": [
+    1.446,
+    1.356,
+    1.471
+   ],
+   "height_raw": 1.356,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "5435023554",
+   "file": "models/custom/5435023554.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.75,
+     -0.652,
+     -0.655
+    ],
+    "max": [
+     0.745,
+     0.585,
+     0.994
+    ]
+   },
+   "size_raw": [
+    1.495,
+    1.237,
+    1.649
+   ],
+   "height_raw": 1.237,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "6580281577",
+   "file": "models/custom/6580281577.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.659,
+     -0.59,
+     -0.709
+    ],
+    "max": [
+     0.659,
+     0.59,
+     0.709
+    ]
+   },
+   "size_raw": [
+    1.318,
+    1.18,
+    1.419
+   ],
+   "height_raw": 1.18,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "698784175",
+   "file": "models/custom/698784175.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -3.487,
+     -3.971,
+     -4.441
+    ],
+    "max": [
+     3.487,
+     3.971,
+     4.441
+    ]
+   },
+   "size_raw": [
+    6.974,
+    7.941,
+    8.881
+   ],
+   "height_raw": 7.941,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "8169113830",
+   "file": "models/custom/8169113830.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1.122,
+     -1.711,
+     -1.035
+    ],
+    "max": [
+     1.122,
+     1.711,
+     1.035
+    ]
+   },
+   "size_raw": [
+    2.244,
+    3.421,
+    2.071
+   ],
+   "height_raw": 3.421,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "8273742858",
+   "file": "models/custom/8273742858.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.947,
+     -1.528,
+     -0.886
+    ],
+    "max": [
+     0.947,
+     1.528,
+     0.886
+    ]
+   },
+   "size_raw": [
+    1.893,
+    3.057,
+    1.771
+   ],
+   "height_raw": 3.057,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "9602709944",
+   "file": "models/custom/9602709944.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.955,
+     -1.443,
+     -0.76
+    ],
+    "max": [
+     0.955,
+     1.443,
+     0.76
+    ]
+   },
+   "size_raw": [
+    1.91,
+    2.886,
+    1.52
+   ],
+   "height_raw": 2.886,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "ambulance",
+   "file": "models/custom/ambulance.glb",
+   "type": "vehicle",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.75,
+     -0.3,
+     -1.625
+    ],
+    "max": [
+     0.75,
+     1.6,
+     1.625
+    ]
+   },
+   "size_raw": [
+    1.5,
+    1.9,
+    3.25
+   ],
+   "height_raw": 1.9,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "barchair",
+   "file": "models/custom/barchair.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1.708,
+     -1.68,
+     -8.041
+    ],
+    "max": [
+     1.68,
+     1.68,
+     1.712
+    ]
+   },
+   "size_raw": [
+    3.388,
+    3.359,
+    9.753
+   ],
+   "height_raw": 3.359,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "barchair2",
+   "file": "models/custom/barchair2.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1.708,
+     -1.68,
+     -8.041
+    ],
+    "max": [
+     1.68,
+     1.68,
+     1.712
+    ]
+   },
+   "size_raw": [
+    3.388,
+    3.359,
+    9.753
+   ],
+   "height_raw": 3.359,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "barchair3",
+   "file": "models/custom/barchair3.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1.708,
+     -1.68,
+     -8.041
+    ],
+    "max": [
+     1.68,
+     1.68,
+     1.712
+    ]
+   },
+   "size_raw": [
+    3.388,
+    3.359,
+    9.753
+   ],
+   "height_raw": 3.359,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "barchair4",
+   "file": "models/custom/barchair4.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1.708,
+     -1.68,
+     -8.041
+    ],
+    "max": [
+     1.68,
+     1.68,
+     1.712
+    ]
+   },
+   "size_raw": [
+    3.388,
+    3.359,
+    9.753
+   ],
+   "height_raw": 3.359,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "bartable",
+   "file": "models/custom/bartable.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -3.605,
+     -11.918,
+     -1
+    ],
+    "max": [
+     5.588,
+     11.918,
+     11.838
+    ]
+   },
+   "size_raw": [
+    9.193,
+    23.836,
+    12.838
+   ],
+   "height_raw": 23.836,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "car",
+   "file": "models/custom/car.glb",
+   "type": "vehicle",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1,
+     -1,
+     -1.313
+    ],
+    "max": [
+     1,
+     1,
+     1.18
+    ]
+   },
+   "size_raw": [
+    2,
+    2,
+    2.493
+   ],
+   "height_raw": 2,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "chair1",
+   "file": "models/custom/chair1.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.148,
+     -1.212,
+     -2.043
+    ],
+    "max": [
+     1.192,
+     0.223,
+     0.753
+    ]
+   },
+   "size_raw": [
+    1.339,
+    1.436,
+    2.796
+   ],
+   "height_raw": 1.436,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "chair2",
+   "file": "models/custom/chair2.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.148,
+     -1.212,
+     -2.043
+    ],
+    "max": [
+     1.192,
+     0.223,
+     0.753
+    ]
+   },
+   "size_raw": [
+    1.339,
+    1.436,
+    2.796
+   ],
+   "height_raw": 1.436,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "chair3",
+   "file": "models/custom/chair3.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.148,
+     -1.212,
+     -2.043
+    ],
+    "max": [
+     1.192,
+     0.223,
+     0.753
+    ]
+   },
+   "size_raw": [
+    1.339,
+    1.436,
+    2.796
+   ],
+   "height_raw": 1.436,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "delivery",
+   "file": "models/custom/delivery.glb",
+   "type": "vehicle",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.75,
+     -1,
+     -1.625
+    ],
+    "max": [
+     0.75,
+     1.5,
+     1.625
+    ]
+   },
+   "size_raw": [
+    1.5,
+    2.5,
+    3.25
+   ],
+   "height_raw": 2.5,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "firetruck",
+   "file": "models/custom/firetruck.glb",
+   "type": "vehicle",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.75,
+     -0.3,
+     -1.7
+    ],
+    "max": [
+     0.75,
+     1.5,
+     1.55
+    ]
+   },
+   "size_raw": [
+    1.5,
+    1.8,
+    3.25
+   ],
+   "height_raw": 1.8,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "fork",
+   "file": "models/custom/fork.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1,
+     -1.698,
+     -0.091
+    ],
+    "max": [
+     1,
+     6.195,
+     0.427
+    ]
+   },
+   "size_raw": [
+    2,
+    7.892,
+    0.518
+   ],
+   "height_raw": 7.892,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "fridge",
+   "file": "models/custom/fridge.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -2.171,
+     -1.943,
+     -4.531
+    ],
+    "max": [
+     0.885,
+     1.983,
+     3.551
+    ]
+   },
+   "size_raw": [
+    3.056,
+    3.926,
+    8.083
+   ],
+   "height_raw": 3.926,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "fridgeletter",
+   "file": "models/custom/fridgeletter.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     0.016,
+     -3.368,
+     -0.03
+    ],
+    "max": [
+     3.553,
+     0.682,
+     0.03
+    ]
+   },
+   "size_raw": [
+    3.537,
+    4.05,
+    0.06
+   ],
+   "height_raw": 4.05,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "garbage-truck",
+   "file": "models/custom/garbage-truck.glb",
+   "type": "vehicle",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.8,
+     -0.3,
+     -1.725
+    ],
+    "max": [
+     0.8,
+     1.475,
+     1.725
+    ]
+   },
+   "size_raw": [
+    1.6,
+    1.775,
+    3.45
+   ],
+   "height_raw": 1.775,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "gazini_re",
+   "file": "models/custom/gazini_re.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -2.556,
+     -1,
+     -1.73
+    ],
+    "max": [
+     1.625,
+     3.022,
+     3.755
+    ]
+   },
+   "size_raw": [
+    4.181,
+    4.022,
+    5.485
+   ],
+   "height_raw": 4.022,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "glasslong",
+   "file": "models/custom/glasslong.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.876,
+     -0.876,
+     -0.19
+    ],
+    "max": [
+     0.876,
+     0.876,
+     3.278
+    ]
+   },
+   "size_raw": [
+    1.752,
+    1.752,
+    3.468
+   ],
+   "height_raw": 1.752,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "glassmartini",
+   "file": "models/custom/glassmartini.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.876,
+     -0.876,
+     -0.19
+    ],
+    "max": [
+     0.876,
+     0.876,
+     1.806
+    ]
+   },
+   "size_raw": [
+    1.752,
+    1.752,
+    1.996
+   ],
+   "height_raw": 1.752,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "glassnormal",
+   "file": "models/custom/glassnormal.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1,
+     -1,
+     -1.288
+    ],
+    "max": [
+     1,
+     1,
+     1
+    ]
+   },
+   "size_raw": [
+    2,
+    2,
+    2.288
+   ],
+   "height_raw": 2,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "hote",
+   "file": "models/custom/hote.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -2.595,
+     -2.595,
+     -3.639
+    ],
+    "max": [
+     2.595,
+     2.595,
+     2.016
+    ]
+   },
+   "size_raw": [
+    5.19,
+    5.19,
+    5.655
+   ],
+   "height_raw": 5.19,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "jar",
+   "file": "models/custom/jar.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.08,
+     -0.08,
+     -0.132
+    ],
+    "max": [
+     0.08,
+     0.08,
+     0.026
+    ]
+   },
+   "size_raw": [
+    0.16,
+    0.16,
+    0.158
+   ],
+   "height_raw": 0.16,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "jar_001",
+   "file": "models/custom/jar_001.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.08,
+     -0.08,
+     -0.132
+    ],
+    "max": [
+     0.08,
+     0.08,
+     0.026
+    ]
+   },
+   "size_raw": [
+    0.16,
+    0.16,
+    0.158
+   ],
+   "height_raw": 0.16,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "jar_002",
+   "file": "models/custom/jar_002.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.08,
+     -0.08,
+     -0.132
+    ],
+    "max": [
+     0.08,
+     0.08,
+     0.026
+    ]
+   },
+   "size_raw": [
+    0.16,
+    0.16,
+    0.158
+   ],
+   "height_raw": 0.16,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "lamp",
+   "file": "models/custom/lamp.glb",
+   "type": "environment",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -9.102,
+     -9.102,
+     -38.553
+    ],
+    "max": [
+     9.102,
+     9.102,
+     0.618
+    ]
+   },
+   "size_raw": [
+    18.204,
+    18.204,
+    39.172
+   ],
+   "height_raw": 18.204,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "lamp_001",
+   "file": "models/custom/lamp_001.glb",
+   "type": "environment",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -9.102,
+     -9.102,
+     -38.553
+    ],
+    "max": [
+     9.102,
+     9.102,
+     0.618
+    ]
+   },
+   "size_raw": [
+    18.204,
+    18.204,
+    39.172
+   ],
+   "height_raw": 18.204,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "lamp_002",
+   "file": "models/custom/lamp_002.glb",
+   "type": "environment",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -9.102,
+     -9.102,
+     -38.553
+    ],
+    "max": [
+     9.102,
+     9.102,
+     0.618
+    ]
+   },
+   "size_raw": [
+    18.204,
+    18.204,
+    39.172
+   ],
+   "height_raw": 18.204,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "plate",
+   "file": "models/custom/plate.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -4.999,
+     -4.999,
+     -0.143
+    ],
+    "max": [
+     4.999,
+     4.999,
+     0.478
+    ]
+   },
+   "size_raw": [
+    9.999,
+    9.999,
+    0.621
+   ],
+   "height_raw": 9.999,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "poele",
+   "file": "models/custom/poele.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1.106,
+     -1.106,
+     -1
+    ],
+    "max": [
+     1.106,
+     2.993,
+     -0.007
+    ]
+   },
+   "size_raw": [
+    2.212,
+    4.099,
+    0.993
+   ],
+   "height_raw": 4.099,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "poseustensils",
+   "file": "models/custom/poseustensils.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.115,
+     -1.312,
+     -0.129
+    ],
+    "max": [
+     0.359,
+     1.312,
+     0.089
+    ]
+   },
+   "size_raw": [
+    0.473,
+    2.624,
+    0.218
+   ],
+   "height_raw": 2.624,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "postit",
+   "file": "models/custom/postit.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1,
+     -1,
+     0
+    ],
+    "max": [
+     1,
+     1,
+     0.161
+    ]
+   },
+   "size_raw": [
+    2,
+    2,
+    0.161
+   ],
+   "height_raw": 2,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "pot",
+   "file": "models/custom/pot.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1,
+     -1,
+     -1.558
+    ],
+    "max": [
+     1,
+     2.534,
+     5.608
+    ]
+   },
+   "size_raw": [
+    2,
+    3.534,
+    7.165
+   ],
+   "height_raw": 3.534,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "robinet",
+   "file": "models/custom/robinet.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.114,
+     -0.114,
+     -0.411
+    ],
+    "max": [
+     1.696,
+     0.428,
+     2.034
+    ]
+   },
+   "size_raw": [
+    1.81,
+    0.542,
+    2.445
+   ],
+   "height_raw": 0.542,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "shelf",
+   "file": "models/custom/shelf.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.578,
+     -3.101,
+     -0.113
+    ],
+    "max": [
+     0.578,
+     3.101,
+     2.148
+    ]
+   },
+   "size_raw": [
+    1.155,
+    6.203,
+    2.261
+   ],
+   "height_raw": 6.203,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "shelftockage",
+   "file": "models/custom/shelftockage.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1,
+     -1,
+     -1
+    ],
+    "max": [
+     0.361,
+     3.117,
+     1
+    ]
+   },
+   "size_raw": [
+    1.361,
+    4.117,
+    2
+   ],
+   "height_raw": 4.117,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "soubik1",
+   "file": "models/custom/soubik1.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1.372,
+     -1.372,
+     0
+    ],
+    "max": [
+     1.372,
+     1.372,
+     1.386
+    ]
+   },
+   "size_raw": [
+    2.744,
+    2.744,
+    1.386
+   ],
+   "height_raw": 2.744,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "soubik2",
+   "file": "models/custom/soubik2.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -2.183,
+     -2.177,
+     -0.044
+    ],
+    "max": [
+     2.171,
+     2.177,
+     2.361
+    ]
+   },
+   "size_raw": [
+    4.354,
+    4.354,
+    2.406
+   ],
+   "height_raw": 4.354,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "spoon",
+   "file": "models/custom/spoon.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.103,
+     -0.695,
+     -0.026
+    ],
+    "max": [
+     0.103,
+     0.295,
+     0.061
+    ]
+   },
+   "size_raw": [
+    0.206,
+    0.99,
+    0.087
+   ],
+   "height_raw": 0.99,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "strainergreen",
+   "file": "models/custom/strainergreen.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.833,
+     -0.833,
+     -0.845
+    ],
+    "max": [
+     0.833,
+     3.321,
+     -0.14
+    ]
+   },
+   "size_raw": [
+    1.665,
+    4.154,
+    0.704
+   ],
+   "height_raw": 4.154,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "strainerred",
+   "file": "models/custom/strainerred.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.833,
+     -0.833,
+     -0.845
+    ],
+    "max": [
+     0.833,
+     3.321,
+     -0.14
+    ]
+   },
+   "size_raw": [
+    1.665,
+    4.154,
+    0.704
+   ],
+   "height_raw": 4.154,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "suv",
+   "file": "models/custom/suv.glb",
+   "type": "vehicle",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.75,
+     -0.3,
+     -1.2
+    ],
+    "max": [
+     0.75,
+     1.1,
+     1.35
+    ]
+   },
+   "size_raw": [
+    1.5,
+    1.4,
+    2.55
+   ],
+   "height_raw": 1.4,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "table",
+   "file": "models/custom/table.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1.928,
+     -2.883,
+     -1.627
+    ],
+    "max": [
+     1.928,
+     2.883,
+     2.095
+    ]
+   },
+   "size_raw": [
+    3.855,
+    5.766,
+    3.722
+   ],
+   "height_raw": 5.766,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "tapetteamouche",
+   "file": "models/custom/tapetteamouche.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1.432,
+     -1.051,
+     -8.926
+    ],
+    "max": [
+     1.432,
+     1.051,
+     1.874
+    ]
+   },
+   "size_raw": [
+    2.863,
+    2.102,
+    10.8
+   ],
+   "height_raw": 2.102,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "tile1",
+   "file": "models/custom/tile1.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1,
+     -1,
+     -0.033
+    ],
+    "max": [
+     1,
+     1,
+     0
+    ]
+   },
+   "size_raw": [
+    2,
+    2,
+    0.033
+   ],
+   "height_raw": 2,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "tile2",
+   "file": "models/custom/tile2.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1,
+     -1,
+     -0.033
+    ],
+    "max": [
+     1,
+     1,
+     0
+    ]
+   },
+   "size_raw": [
+    2,
+    2,
+    0.033
+   ],
+   "height_raw": 2,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "tile3",
+   "file": "models/custom/tile3.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1,
+     -1,
+     -0.033
+    ],
+    "max": [
+     1,
+     1,
+     0
+    ]
+   },
+   "size_raw": [
+    2,
+    2,
+    0.033
+   ],
+   "height_raw": 2,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "tile4",
+   "file": "models/custom/tile4.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1,
+     -1,
+     -0.033
+    ],
+    "max": [
+     1,
+     1,
+     0
+    ]
+   },
+   "size_raw": [
+    2,
+    2,
+    0.033
+   ],
+   "height_raw": 2,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "tile5",
+   "file": "models/custom/tile5.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1,
+     -1,
+     -0.033
+    ],
+    "max": [
+     1,
+     1,
+     0
+    ]
+   },
+   "size_raw": [
+    2,
+    2,
+    0.033
+   ],
+   "height_raw": 2,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "tractor",
+   "file": "models/custom/tractor.glb",
+   "type": "vehicle",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.671,
+     -0.526,
+     -0.991
+    ],
+    "max": [
+     0.671,
+     1.414,
+     0.991
+    ]
+   },
+   "size_raw": [
+    1.342,
+    1.939,
+    1.983
+   ],
+   "height_raw": 1.939,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "trash",
+   "file": "models/custom/trash.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1.218,
+     -1.218,
+     -1.28
+    ],
+    "max": [
+     1.218,
+     1.218,
+     1.948
+    ]
+   },
+   "size_raw": [
+    2.437,
+    2.437,
+    3.228
+   ],
+   "height_raw": 2.437,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "truck",
+   "file": "models/custom/truck.glb",
+   "type": "vehicle",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.75,
+     -0.3,
+     -1.475
+    ],
+    "max": [
+     0.75,
+     1.15,
+     1.475
+    ]
+   },
+   "size_raw": [
+    1.5,
+    1.45,
+    2.95
+   ],
+   "height_raw": 1.45,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "ustensiliron",
+   "file": "models/custom/ustensiliron.glb",
+   "type": "environment",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1.396,
+     -5.424,
+     -5.152
+    ],
+    "max": [
+     1.396,
+     5.424,
+     13.746
+    ]
+   },
+   "size_raw": [
+    2.793,
+    10.849,
+    18.899
+   ],
+   "height_raw": 10.849,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "ustensilwood",
+   "file": "models/custom/ustensilwood.glb",
+   "type": "environment",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1.396,
+     -3.093,
+     -1
+    ],
+    "max": [
+     1.396,
+     3.093,
+     16.104
+    ]
+   },
+   "size_raw": [
+    2.793,
+    6.186,
+    17.104
+   ],
+   "height_raw": 6.186,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "ustensilwood_001",
+   "file": "models/custom/ustensilwood_001.glb",
+   "type": "environment",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1.396,
+     -5.424,
+     -1
+    ],
+    "max": [
+     1.396,
+     5.424,
+     17.899
+    ]
+   },
+   "size_raw": [
+    2.793,
+    10.849,
+    18.899
+   ],
+   "height_raw": 10.849,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "ustensilwood_002",
+   "file": "models/custom/ustensilwood_002.glb",
+   "type": "environment",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -4.373,
+     -4.132,
+     -1
+    ],
+    "max": [
+     1.396,
+     4.132,
+     16.096
+    ]
+   },
+   "size_raw": [
+    5.769,
+    8.264,
+    17.096
+   ],
+   "height_raw": 8.264,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "ustensilwood_003",
+   "file": "models/custom/ustensilwood_003.glb",
+   "type": "environment",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -4.373,
+     -4.132,
+     -1
+    ],
+    "max": [
+     1.396,
+     4.132,
+     16.096
+    ]
+   },
+   "size_raw": [
+    5.769,
+    8.264,
+    17.096
+   ],
+   "height_raw": 8.264,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "ustensilwood_004",
+   "file": "models/custom/ustensilwood_004.glb",
+   "type": "environment",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1.396,
+     -3.093,
+     -1
+    ],
+    "max": [
+     1.396,
+     3.093,
+     16.104
+    ]
+   },
+   "size_raw": [
+    2.793,
+    6.186,
+    17.104
+   ],
+   "height_raw": 6.186,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "ustensilwood_005",
+   "file": "models/custom/ustensilwood_005.glb",
+   "type": "environment",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -4.373,
+     -4.132,
+     -1
+    ],
+    "max": [
+     1.396,
+     4.132,
+     16.096
+    ]
+   },
+   "size_raw": [
+    5.769,
+    8.264,
+    17.096
+   ],
+   "height_raw": 8.264,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "ustensilwood_006",
+   "file": "models/custom/ustensilwood_006.glb",
+   "type": "environment",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1.191,
+     -1.191,
+     -1
+    ],
+    "max": [
+     1.191,
+     1.191,
+     62.732
+    ]
+   },
+   "size_raw": [
+    2.381,
+    2.381,
+    63.732
+   ],
+   "height_raw": 2.381,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "van",
+   "file": "models/custom/van.glb",
+   "type": "vehicle",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -0.75,
+     -0.3,
+     -1.5
+    ],
+    "max": [
+     0.75,
+     1.15,
+     1.25
+    ]
+   },
+   "size_raw": [
+    1.5,
+    1.45,
+    2.75
+   ],
+   "height_raw": 1.45,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "wallsandfloor",
+   "file": "models/custom/wallsandfloor.glb",
+   "type": "environment",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -7.857,
+     -7.857,
+     -0.42
+    ],
+    "max": [
+     7.437,
+     7.437,
+     6.277
+    ]
+   },
+   "size_raw": [
+    15.294,
+    15.294,
+    6.697
+   ],
+   "height_raw": 15.294,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "whashing_machine",
+   "file": "models/custom/whashing_machine.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1.747,
+     -1,
+     -1
+    ],
+    "max": [
+     2.481,
+     3.156,
+     4.172
+    ]
+   },
+   "size_raw": [
+    4.228,
+    4.156,
+    5.172
+   ],
+   "height_raw": 4.156,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "window",
+   "file": "models/custom/window.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     5.353,
+     -11.656,
+     3.495
+    ],
+    "max": [
+     9.229,
+     -11.187,
+     8.416
+    ]
+   },
+   "size_raw": [
+    3.877,
+    0.47,
+    4.922
+   ],
+   "height_raw": 0.47,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "workplan",
+   "file": "models/custom/workplan.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1.419,
+     -1,
+     -1
+    ],
+    "max": [
+     2.482,
+     2.523,
+     2.221
+    ]
+   },
+   "size_raw": [
+    3.9,
+    3.523,
+    3.221
+   ],
+   "height_raw": 3.523,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "workplan_001",
+   "file": "models/custom/workplan_001.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1,
+     -2.523,
+     -1
+    ],
+    "max": [
+     5.732,
+     4.115,
+     2.221
+    ]
+   },
+   "size_raw": [
+    6.732,
+    6.639,
+    3.221
+   ],
+   "height_raw": 6.639,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "workplan_002",
+   "file": "models/custom/workplan_002.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1,
+     -1,
+     -1
+    ],
+    "max": [
+     2.482,
+     2.523,
+     2.221
+    ]
+   },
+   "size_raw": [
+    3.482,
+    3.523,
+    3.221
+   ],
+   "height_raw": 3.523,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  },
+  {
+   "id": "workplan_003",
+   "file": "models/custom/workplan_003.glb",
+   "type": "prop",
+   "type_guessed": true,
+   "front": "+z",
+   "bbox_raw": {
+    "min": [
+     -1,
+     -1,
+     -1
+    ],
+    "max": [
+     2.482,
+     2.523,
+     2.274
+    ]
+   },
+   "size_raw": [
+    3.482,
+    3.523,
+    3.274
+   ],
+   "height_raw": 3.523,
+   "height": null,
+   "scale": 1,
+   "height_note": "not measured in studs yet: scale it against a character before use"
+  }
+ ]
+}
