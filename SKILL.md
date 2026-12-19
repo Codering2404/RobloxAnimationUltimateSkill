@@ -74,3 +74,10 @@ Do the steps in order. A step marked **STOP** ends your turn: show the thing, as
 - `models/custom/catalog.json`: the person's own `.glb` models (id, file, type, height in studs for characters, scale, front `+z`). Read it before any free-model search.
 - `docs/api.md`: the index of the engine's API. The topics are in `docs/api/` (characters, worlds, models, kits and the place plan, camera and frame check, story.json, props): read only the file you need.
 - Engine files (the workspace is built from them): `setup.mjs`, `voice.mjs`, `mouth.mjs`, `render.mjs`, `pf.mjs`, the engine, `lib/blocky/`, music and sound effects, textures, fonts, the example `scenes/balloons.js` + `story.json`, `install/node.sh|ps1`.
+
+## Works in Claude and in Manus
+
+- Never use fixed paths (`C:\\Users\\...`, `/home/...`). Use the workspace folder (`roblox-shorts`) and relative paths; the per-system examples in `docs/skill/setup.md` are the only paths written out.
+- The person may not see your files. Deliver stills and the final video as files (`SendUserFile`, or the file output of Manus) and say where they are in plain words.
+- Keys stay in `.env`, which git ignores. Ask for one key at a time, only for the provider they chose.
+- Ask where to render (their computer or Manus) before `node render.mjs video`; the steps are in `docs/skill/render.md`.

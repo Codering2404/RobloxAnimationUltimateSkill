@@ -157,7 +157,7 @@ function readStory() {
   return JSON.parse(fs.readFileSync(f, 'utf8').replace(/^\uFEFF/, ''))
 }
 function pickProvider(story) {
-  const p = opt('--provider') || story?.voice?.provider || (keyOf('fish') ? 'fish' : keyOf('elevenlabs') ? 'elevenlabs' : 'free')
+  const p = opt('--provider') || story?.voice?.provider || (keyOf('elevenlabs') ? 'elevenlabs' : keyOf('fish') ? 'fish' : 'free')
   if (!TTS[p]) die(`Unknown provider "${p}". Use fish, elevenlabs or free.`)
   return p
 }
@@ -205,7 +205,7 @@ async function check() {
   console.log(`With no --provider, this folder would use: ${pickProvider(fs.existsSync(path.join(PROJECT, 'story.json')) ? readStory() : null)}`)
 }
 async function voices() {
-  const p = opt('--provider') || (keyOf('fish') ? 'fish' : keyOf('elevenlabs') ? 'elevenlabs' : 'free')
+  const p = opt('--provider') || (keyOf('elevenlabs') ? 'elevenlabs' : keyOf('fish') ? 'fish' : 'free')
   if (p === 'free') { for (const [id, what] of FREE_VOICES) console.log(`${id} | ${what}`); return console.log('Any Microsoft Edge voice name works, for example en-IN-NeerjaNeural.') }
   if (p === 'fish') {
     console.log(`${DEFAULT_VOICE.fish} | Roblox Rant (the default: the kid voice of these shorts)`)
@@ -259,7 +259,7 @@ async function make() {
       const aligned = !cut && p === 'fish' ? await alignWords(wav, text) : null
       const timed = cut ? words.map(([w, s, e]) => [w, (s - cut[0]) / post, (e - cut[0]) / post]).filter(([w]) => clean(w)) : aligned?.length ? aligned : spreadWords(text, dur)
       fs.writeFileSync(meta, JSON.stringify({ words: timed }))
-    } else console.log(`cached  ${i + 1}/${story.beats.length}: ${text.slice(0, 60)}`)
+    } else console.log(`cached  ${i + 1}/${story.beats.length} (${p}, voice ${voice}, speed ${speed}, pitch ${pitch}): ${text.slice(0, 60)}`)   // cache is per provider, voice, speed and pitch: another provider's audio is never reused
     const dur = wavSeconds(wav), words = JSON.parse(fs.readFileSync(meta, 'utf8').replace(/^\uFEFF/, '')).words
     const r3 = (v) => Math.round(v * 1000) / 1000
     lines.push({ index: i, text, start: r3(t), end: r3(t + dur), words: words.map(([w, s, e]) => ({ word: w, start: r3(t + s), end: r3(t + e) })) })
