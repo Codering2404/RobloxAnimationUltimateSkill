@@ -1,170 +1,630 @@
 {
- "example": true,
- "title": "In This Town, Every Laugh Blows a BALLOON",
- "format": "vertical",
- "fps": 30,
- "captions": false,
- "music": "audio/numbers.mp3",
- "musicVolume": 0.12,
- "voice": {
-  "provider": "elevenlabs",
-  "id": "pNInz6obpgDQGcFmaJgB"
- },
- "voiceSpeed": 1.3,
- "voicePitch": 2.5,
- "keys": [
-  "balloon",
-  "grape",
-  "floor",
-  "ceiling",
-  "nobody",
-  "net",
-  "serious",
-  "3",
-  "pia",
-  "pudding",
-  "6",
-  "hat",
-  "tower",
-  "60",
-  "200"
- ],
- "places": [
-  {
-   "name": "the shop street",
-   "lines": [
-    "1-3",
-    5,
-    "8-13"
-   ],
-   "build": "world:city"
+  "example": true,
+  "title": "In This Town, Every Laugh Blows a BALLOON",
+  "format": "vertical",
+  "fps": 30,
+  "captions": false,
+  "music": "audio/numbers.mp3",
+  "musicVolume": 0.12,
+  "voice": {
+    "provider": "elevenlabs",
+    "id": "pNInz6obpgDQGcFmaJgB"
   },
-  {
-   "name": "the classroom",
-   "lines": [
-    4,
-    7
-   ],
-   "build": "hand",
-   "why": "built before kits existed; a new story uses the School kit"
+  "voiceSpeed": 1.3,
+  "voicePitch": 2.5,
+  "keys": [
+    "balloon",
+    "grape",
+    "floor",
+    "ceiling",
+    "nobody",
+    "net",
+    "serious",
+    "3",
+    "pia",
+    "pudding",
+    "6",
+    "hat",
+    "tower",
+    "60",
+    "200"
+  ],
+  "places": [
+    {
+      "name": "the shop street",
+      "build": "world:city",
+      "lines": [
+        "1-3",
+        5,
+        "8-13"
+      ]
+    },
+    {
+      "name": "the classroom",
+      "build": "room:classroom",
+      "lines": [
+        4,
+        7
+      ],
+      "why": "a school room with a ceiling net; built before kits existed"
+    },
+    {
+      "name": "the cinema",
+      "build": "building:cinema:hall",
+      "lines": [
+        6
+      ],
+      "why": "rows of red seats and a documentary sign"
+    },
+    {
+      "name": "the clock tower",
+      "build": "building:tower:stairs",
+      "lines": [
+        "14-16"
+      ],
+      "why": "one tall tower with a clock face and a ladder"
+    }
+  ],
+  "beats": [
+    {
+      "line": "In this town, every time you laugh, a balloon pops out of your mouth.",
+      "style": "town",
+      "scene": "balloons-plan",
+      "seconds": 3.18,
+      "place": "the shop street",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "man"
+          ],
+          "does": "Man walks toward the camera, grinning",
+          "face": "happy"
+        },
+        {
+          "on": "laugh",
+          "frame": "medium",
+          "who": [
+            "man"
+          ],
+          "does": "Man laughs, mouth wide open",
+          "face": "happy"
+        },
+        {
+          "on": "balloon",
+          "frame": "insert",
+          "who": "thing",
+          "does": "A red balloon pops out of the man's mouth",
+          "thing": "red balloon",
+          "owner": "man"
+        }
+      ]
+    },
+    {
+      "line": "A giggle makes one the size of a grape.",
+      "style": "town",
+      "scene": "balloons-plan",
+      "seconds": 1.54,
+      "place": "the shop street",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "pia"
+          ],
+          "does": "Pia giggles, head shaking",
+          "face": "happy"
+        },
+        {
+          "on": "grape",
+          "frame": "insert",
+          "who": "thing",
+          "does": "A tiny balloon the size of a grape floats out of Pia's mouth",
+          "thing": "yellow balloon",
+          "owner": "pia"
+        }
+      ]
+    },
+    {
+      "line": "A real laugh makes one big enough to lift you off the floor.",
+      "style": "town",
+      "scene": "balloons-plan",
+      "seconds": 2.23,
+      "place": "the shop street",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "low",
+          "who": [
+            "man"
+          ],
+          "does": "Man laughs hard, arms out",
+          "face": "happy"
+        },
+        {
+          "on": "lift",
+          "frame": "wide",
+          "who": [
+            "man"
+          ],
+          "does": "Man rises off the ground, legs kicking",
+          "face": "happy"
+        }
+      ]
+    },
+    {
+      "line": "Last year, our teacher laughed at her own joke and spent math class on the ceiling.",
+      "style": "town",
+      "scene": "balloons-plan",
+      "seconds": 3.18,
+      "place": "the classroom",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "teacher"
+          ],
+          "does": "Teacher laughs at her own joke, arms out",
+          "face": "happy"
+        },
+        {
+          "on": "spent",
+          "frame": "medium",
+          "who": [
+            "teacher"
+          ],
+          "does": "Teacher floats up, legs kicking",
+          "face": "happy"
+        },
+        {
+          "on": "ceiling",
+          "frame": "wide",
+          "who": [
+            "teacher"
+          ],
+          "does": "Teacher stuck against the ceiling, a balloon under her",
+          "face": "happy"
+        }
+      ]
+    },
+    {
+      "line": "So nobody here laughs.",
+      "style": "town",
+      "scene": "balloons-plan",
+      "seconds": 1.2,
+      "place": "the shop street",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "man"
+          ],
+          "does": "Man stares at the camera, arms folded",
+          "face": "neutral"
+        }
+      ]
+    },
+    {
+      "line": "The cinema only shows documentaries.",
+      "style": "town",
+      "scene": "balloons-plan",
+      "seconds": 2.3,
+      "place": "the cinema",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "man",
+            "k2",
+            "k3"
+          ],
+          "does": "Man and two kids sit in red seats facing the screen",
+          "face": "frown"
+        },
+        {
+          "on": "documentaries",
+          "frame": "insert",
+          "who": "thing",
+          "does": "A sign: A DOCUMENTARY ABOUT SNAILS, PART 7",
+          "thing": "cinema sign",
+          "text": "A DOCUMENTARY ABOUT SNAILS PART 7"
+        }
+      ]
+    },
+    {
+      "line": "Every classroom has a net.",
+      "style": "town",
+      "scene": "balloons-plan",
+      "seconds": 1.06,
+      "place": "the classroom",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "k2",
+            "k3"
+          ],
+          "does": "Two classmates look up at the ceiling",
+          "face": "oh"
+        },
+        {
+          "on": "net",
+          "frame": "insert",
+          "who": "thing",
+          "does": "A white net stretches across the classroom ceiling",
+          "thing": "net"
+        }
+      ]
+    },
+    {
+      "line": "And me? I'm the most serious kid in school.",
+      "style": "town",
+      "scene": "balloons-plan",
+      "seconds": 3.78,
+      "place": "the shop street",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "kid"
+          ],
+          "does": "Kid folds arms, glaring at the camera",
+          "face": "cool"
+        },
+        {
+          "on": "serious",
+          "frame": "face",
+          "who": [
+            "kid"
+          ],
+          "does": "Kid's eyes narrow, deadpan",
+          "face": "neutral"
+        }
+      ]
+    },
+    {
+      "line": "I have not laughed in 3 years.",
+      "style": "town",
+      "scene": "balloons-plan",
+      "seconds": 1.24,
+      "place": "the shop street",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "face",
+          "who": [
+            "kid"
+          ],
+          "does": "Kid's deadpan stare at the camera",
+          "face": "neutral"
+        },
+        {
+          "on": "3",
+          "frame": "medium",
+          "who": [
+            "man"
+          ],
+          "does": "Man walks by, head bobbing, big smile",
+          "face": "happy"
+        }
+      ]
+    },
+    {
+      "line": "My little sister Pia laughs at everything.",
+      "style": "town",
+      "scene": "balloons-plan",
+      "seconds": 2.56,
+      "place": "the shop street",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "pia",
+            "man"
+          ],
+          "does": "Pia laughs, rocking side to side",
+          "face": "happy"
+        },
+        {
+          "on": "everything",
+          "frame": "insert",
+          "who": "thing",
+          "does": "A yellow balloon bobs above Pia",
+          "thing": "yellow balloon",
+          "owner": "pia"
+        }
+      ]
+    },
+    {
+      "line": "Spoons. Pigeons. The word \"pudding.\"",
+      "style": "town",
+      "scene": "balloons-plan",
+      "seconds": 1.9,
+      "place": "the shop street",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "insert",
+          "who": "thing",
+          "does": "A spoon floats out of a balloon",
+          "thing": "spoon",
+          "owner": "pia"
+        },
+        {
+          "on": "pigeons",
+          "frame": "insert",
+          "who": "thing",
+          "does": "A pigeon flaps past the camera",
+          "thing": "pigeon"
+        },
+        {
+          "on": "pudding",
+          "frame": "insert",
+          "who": "thing",
+          "does": "A sign: PUDDING",
+          "thing": "pudding sign",
+          "text": "PUDDING"
+        }
+      ]
+    },
+    {
+      "line": "I pull her down by the ankle about 6 times a day.",
+      "style": "town",
+      "scene": "balloons-plan",
+      "seconds": 2.19,
+      "place": "the shop street",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "kid"
+          ],
+          "does": "Kid grabs Pia's ankle and pulls",
+          "face": "smirk"
+        },
+        {
+          "on": "ankle",
+          "frame": "low",
+          "who": [
+            "pia"
+          ],
+          "does": "Pia lifted, legs kicking, balloon bobbing",
+          "face": "happy"
+        },
+        {
+          "on": "6",
+          "frame": "wide",
+          "who": [
+            "kid",
+            "pia"
+          ],
+          "does": "Kid holds Pia's ankle, dragging her back down",
+          "face": "neutral"
+        }
+      ]
+    },
+    {
+      "line": "Then, on Saturday, a pigeon stole a man's hat.",
+      "style": "town",
+      "scene": "balloons-plan",
+      "seconds": 2.26,
+      "place": "the shop street",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "man"
+          ],
+          "does": "Man looks up, hand on his head",
+          "face": "neutral"
+        },
+        {
+          "on": "pigeon",
+          "frame": "insert",
+          "who": "thing",
+          "does": "A pigeon flies off with the man's hat",
+          "thing": "pigeon"
+        },
+        {
+          "on": "stole",
+          "frame": "medium",
+          "who": [
+            "man"
+          ],
+          "does": "Man shouts, arms up, hat gone",
+          "face": "shout"
+        }
+      ]
+    },
+    {
+      "line": "Pia laughed so hard she went up past the roofs and got stuck on top of the clock tower.",
+      "style": "town",
+      "scene": "balloons-plan",
+      "seconds": 3.27,
+      "place": "the clock tower",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "pia"
+          ],
+          "does": "Pia laughs, a balloon lifting her",
+          "face": "happy"
+        },
+        {
+          "on": "went",
+          "frame": "wide",
+          "who": [
+            "pia"
+          ],
+          "does": "Pia rises above the rooftops, legs kicking",
+          "face": "happy"
+        },
+        {
+          "on": "stuck",
+          "frame": "top",
+          "who": [
+            "pia"
+          ],
+          "does": "Pia stuck on top of the tower, arms out",
+          "face": "scared"
+        }
+      ]
+    },
+    {
+      "line": "\"Our ladder is 60 feet,\" the fire chief said.",
+      "style": "town",
+      "scene": "balloons-plan",
+      "seconds": 1.93,
+      "place": "the clock tower",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "medium",
+          "who": [
+            "chief"
+          ],
+          "does": "Fire chief shouts up at the tower",
+          "face": "frown"
+        },
+        {
+          "on": "60",
+          "frame": "insert",
+          "who": "thing",
+          "does": "A ladder reaching up the tower",
+          "thing": "ladder"
+        }
+      ]
+    },
+    {
+      "line": "\"She's at 200.\"",
+      "style": "town",
+      "scene": "balloons-plan",
+      "seconds": 0.75,
+      "place": "the clock tower",
+      "shots": [
+        {
+          "on": 0,
+          "frame": "wide",
+          "who": [
+            "pia"
+          ],
+          "does": "Pia at the top of the clock tower, arms flailing",
+          "face": "scared"
+        },
+        {
+          "on": "200",
+          "frame": "face",
+          "who": [
+            "pia"
+          ],
+          "does": "Close-up on Pia's wide eyes",
+          "face": "scared"
+        }
+      ]
+    }
+  ],
+  "sound": {
+    "bed": "none",
+    "music": -14
   },
-  {
-   "name": "the cinema",
-   "lines": [
-    6
-   ],
-   "build": "hand",
-   "why": "no Polyfork kit has a cinema hall with rows of seats"
-  },
-  {
-   "name": "the clock tower",
-   "lines": [
-    "14-16"
-   ],
-   "build": "hand",
-   "why": "one tall tower with a clock face and a ladder, not in any kit"
+  "cast": [
+    {
+      "name": "kid",
+      "preset": "kid",
+      "why": "the deadpan narrator, the most serious kid in school"
+    },
+    {
+      "name": "pia",
+      "preset": "baby sister",
+      "why": "the narrator's little sister who laughs at everything and floats away"
+    },
+    {
+      "name": "man",
+      "preset": "dad",
+      "why": "the man whose hat a pigeon steals, and who laughs up the balloon in the first shot"
+    },
+    {
+      "name": "teacher",
+      "preset": "teacher",
+      "why": "laughs at her own joke and floats to the classroom ceiling"
+    },
+    {
+      "name": "chief",
+      "preset": "firefighter",
+      "why": "the fire chief who measures the ladder against the clock tower"
+    },
+    {
+      "name": "k2",
+      "preset": "school kid",
+      "why": "a classmate who reacts to the teacher and the net"
+    },
+    {
+      "name": "k3",
+      "preset": "sister",
+      "why": "a classmate who frowns at the laughing and watches the cinema"
+    }
+  ],
+  "make": {
+    "red balloon": [
+      {
+        "shape": "ball",
+        "color": "red",
+        "size": 2
+      }
+    ],
+    "yellow balloon": [
+      {
+        "shape": "ball",
+        "color": "yellow",
+        "size": 2
+      }
+    ],
+    "cinema sign": [
+      {
+        "shape": "box",
+        "color": "white",
+        "size": 2
+      }
+    ],
+    "net": [
+      {
+        "shape": "box",
+        "color": "white",
+        "size": 3
+      }
+    ],
+    "pigeon": [
+      {
+        "shape": "box",
+        "color": "grey",
+        "size": 1
+      }
+    ],
+    "pudding sign": [
+      {
+        "shape": "box",
+        "color": "white",
+        "size": 1
+      }
+    ],
+    "ladder": [
+      {
+        "shape": "stick",
+        "color": "grey",
+        "size": 6
+      }
+    ]
   }
- ],
- "beats": [
-  {
-   "line": "In this town, every time you laugh, a balloon pops out of your mouth.",
-   "style": "town",
-   "scene": "balloons",
-   "seconds": 3.18
-  },
-  {
-   "line": "A giggle makes one the size of a grape.",
-   "style": "town",
-   "scene": "balloons",
-   "seconds": 1.54
-  },
-  {
-   "line": "A real laugh makes one big enough to lift you off the floor.",
-   "style": "town",
-   "scene": "balloons",
-   "seconds": 2.23
-  },
-  {
-   "line": "Last year, our teacher laughed at her own joke and spent math class on the ceiling.",
-   "style": "town",
-   "scene": "balloons",
-   "seconds": 3.18
-  },
-  {
-   "line": "So nobody here laughs.",
-   "style": "town",
-   "scene": "balloons",
-   "seconds": 1.2
-  },
-  {
-   "line": "The cinema only shows documentaries.",
-   "style": "town",
-   "scene": "balloons",
-   "seconds": 2.3
-  },
-  {
-   "line": "Every classroom has a net.",
-   "style": "town",
-   "scene": "balloons",
-   "seconds": 1.06
-  },
-  {
-   "line": "And me? I'm the most serious kid in school.",
-   "style": "town",
-   "scene": "balloons",
-   "seconds": 3.78
-  },
-  {
-   "line": "I have not laughed in 3 years.",
-   "style": "town",
-   "scene": "balloons",
-   "seconds": 1.24
-  },
-  {
-   "line": "My little sister Pia laughs at everything.",
-   "style": "town",
-   "scene": "balloons",
-   "seconds": 2.56
-  },
-  {
-   "line": "Spoons. Pigeons. The word \"pudding.\"",
-   "style": "town",
-   "scene": "balloons",
-   "seconds": 1.9
-  },
-  {
-   "line": "I pull her down by the ankle about 6 times a day.",
-   "style": "town",
-   "scene": "balloons",
-   "seconds": 2.19
-  },
-  {
-   "line": "Then, on Saturday, a pigeon stole a man's hat.",
-   "style": "town",
-   "scene": "balloons",
-   "seconds": 2.26
-  },
-  {
-   "line": "Pia laughed so hard she went up past the roofs and got stuck on top of the clock tower.",
-   "style": "town",
-   "scene": "balloons",
-   "seconds": 3.27
-  },
-  {
-   "line": "\"Our ladder is 60 feet,\" the fire chief said.",
-   "style": "town",
-   "scene": "balloons",
-   "seconds": 1.93
-  },
-  {
-   "line": "\"She's at 200.\"",
-   "style": "town",
-   "scene": "balloons",
-   "seconds": 0.75
-  }
- ],
- "sound": {
-  "bed": "none",
-  "music": -14
- }
 }
