@@ -268,7 +268,7 @@
             "kid"
           ],
           "face": "cool",
-          "does": "Kid folds arms in the street, glaring at the camera"
+          "does": "Kid stands still, folds arms, glaring at the camera"
         },
         {
           "on": "serious",
@@ -277,7 +277,7 @@
             "kid"
           ],
           "face": "neutral",
-          "does": "Kid's eyes narrow, deadpan"
+          "does": "Kid stands still, eyes narrowing, deadpan, stares at the camera"
         },
         {
           "on": "school",
@@ -286,7 +286,7 @@
             "kid"
           ],
           "face": "smirk",
-          "does": "Kid nods once, dead serious"
+          "does": "Kid stands still, nods once, dead serious"
         }
       ]
     },
@@ -389,7 +389,7 @@
           "who": [
             "kid"
           ],
-          "does": "Kid grabs Pia's ankle and pulls",
+          "does": "Kid stands still and grabs Pia's ankle",
           "face": "smirk"
         },
         {
@@ -408,7 +408,7 @@
             "kid",
             "pia"
           ],
-          "does": "Kid holds Pia's ankle, dragging her back down",
+          "does": "Kid stands still, holding Pia's ankle while Pia is pulled down",
           "face": "neutral"
         }
       ]
@@ -431,10 +431,12 @@
         },
         {
           "on": "pigeon",
-          "frame": "insert",
-          "who": "thing",
-          "does": "A pigeon flies off with the man's hat",
-          "thing": "pigeon"
+          "frame": "wide",
+          "who": [
+            "man"
+          ],
+          "face": "shout",
+          "does": "A pigeon flies off with the man's hat"
         },
         {
           "on": "stole",

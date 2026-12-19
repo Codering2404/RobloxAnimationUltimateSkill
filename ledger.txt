@@ -36,7 +36,7 @@ line 12 at the shop street: "I pull her down by the ankle about 6 times a day."
   things: red balloon down (man); yellow balloon down (pia); spoon down (undefined); pudding sign down (undefined)
 line 13 at the shop street: "Then, on Saturday, a pigeon stole a man's hat."
   people: (no blocking)
-  things: red balloon down (man); yellow balloon down (pia); spoon down (undefined); pudding sign down (undefined); pigeon down (man)
+  things: red balloon down (man); yellow balloon down (pia); spoon down (undefined); pudding sign down (undefined)
 line 14 at the clock tower: "Pia laughed so hard she went up past the roofs and got stuck"
   people: (no blocking)
   things: (none)
