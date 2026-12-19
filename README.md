@@ -15,7 +15,7 @@ The roblox-shorts skill (version 4.0) with the owner's own 3D models.
 - `kits/`: the furniture models (`.gltf` + `.bin`).
 - `models/custom/`: the owner's own `.glb` models, indexed by `models/custom/catalog.json` (id, file, type, height in studs for characters, scale, front `+z`). Read it before any Polyfork or Shuriken search.
   - `characters/` (`char_*`), `vehicles/` (`vehicle_*`), `environments/` (`env_*`), `props/` (`prop_*`). The first 95 files sit directly in `models/custom/`. `SOURCES.md` maps each new file to its original name.
-- `animations/mixamo/`: 50 Mixamo clips as `.fbx` (`anim_*.fbx`). Convert them to `.glb` before the engine can play them.
+- `animations/mixamo/`: 50 Mixamo clips as `.glb` (`anim_*.glb`), converted from FBX; the engine plays them.
 - `outfits/`: the avatar outfit catalog (`catalog.json`). `hair/`: hair models index. `data`-like files at the root: `shuriken.json` (free kit list), `outfit.json`, `story.json` (the example video).
 - `licenses/`: the licences of the bundled fonts and assets.
 
