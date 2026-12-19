@@ -641,7 +641,7 @@ if (CUSTOM.size || PLACE_CUSTOM.size) PLAN.custom = [...new Set([...CUSTOM, ...P
 if (NEEDS.length) console.log([...new Set(NEEDS)].join('\n'))
 const out = `${MARK} from story.json: the engine's director plays this plan (lib/blocky/director.js). Nothing to edit here:
 // change the story in story.json and run node plan-scene.mjs again.
-import { director } from './lib/blocky/index.js'
+import { director } from '../lib/blocky/index.js'
 export default director(${JSON.stringify(PLAN)})
 `
 fs.mkdirSync(path.dirname(file), { recursive: true }); fs.writeFileSync(file, out)
