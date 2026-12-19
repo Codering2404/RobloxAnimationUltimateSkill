@@ -918,5 +918,13 @@
   "scale": 1,
   "front": "+z",
   "source": "Robloxassetsforanimations (see models/custom/SOURCES.md)"
+ },
+ "char_x_bot": {
+  "file": "/models/custom/characters/char_x_bot.glb",
+  "type": "character",
+  "height": 5.2,
+  "scale": 1,
+  "front": "+z",
+  "source": "Mixamo X Bot (Adobe Mixamo, with Idle clip)"
  }
 }
