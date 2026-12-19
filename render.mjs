@@ -2,7 +2,7 @@
 // node render.mjs stills                one picture per beat (middle of each) + stills/sheet.jpg
 // node render.mjs stills 1.5,4,9        pictures at those seconds of the whole video
 // node render.mjs video                 out/video.mp4 with the full soundtrack (voice + a score + SFX + beds, made in code by
-//                                        audio/soundtrack.mjs; story.sound sets it up). SFX are always in; music can be off
+//                                        audio/soundtrack.mjs; story.sound sets it up). SFX are in (story sounds only, unless story.autoSfx is true); music can be off
 //                                        (sound.music: false) or a track the person owns (story.music).
 // node render.mjs preview               serve the project, open the printed URL to watch it live
 // node render.mjs history              the recent videos' places, themes and seeds (pick others for a new one)
@@ -432,7 +432,9 @@ if (cmd === 'preview') {
       if (base && story.sfx !== false) {
         try {
           const { planSfx, savePlan } = await import('./audio/sfx-plan.mjs'), { mixSfx } = await import('./audio/sfx-mix.mjs')
-          const plan = planSfx(events.filter((e) => e.at <= until)); savePlan(ROOT, plan)
+          // automatic sounds (the automatic cut, landing and sparkle clicks) stay off unless story.autoSfx is true; story sounds (d.sfx, "sfx" on a shot) always play
+          const keep = (e) => story.autoSfx === true || !String(e.key ?? '').startsWith('auto:')
+          const plan = planSfx(events.filter((e) => e.at <= until && keep(e))); savePlan(ROOT, plan)
           audio = mixSfx(base, voice, plan, path.join(ROOT, 'out', 'final.wav')); console.log(`\nsfx: ${plan.length} sounds (out/sfx-plan.json)`)
         } catch (e) { console.error('\nsfx skipped:', e.message) }
       }

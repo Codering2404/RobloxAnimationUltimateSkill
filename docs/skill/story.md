@@ -21,3 +21,10 @@ Before writing, read `references/story-structure.md` (the beat sheet, the senten
 
 Write it for the length they want (default 45 s; shape F: words = seconds × 5, other shapes × 4.3). For a short one (15–25 s) use the premise + two proofs + one encounter with a roast + the twist: 5–9 lines. Every script has a clear setup (line 1 is the premise), a chain of events that follows from it, and a concrete ending that closes the premise: the last line pays it off. Never end on an open question or a cut-off moment unless the person asked for a part 2 (then end on a card that says so). Show plain lines with the title and the word count, and ask: "Change anything, or shall I voice it?"
 
+### Story rules (every script, before step 3 writes lines)
+
+- **Hook in the first 2 seconds:** start on the absurd situation or the conflict. No slow intro, no "In this town..." unless it is the joke itself. The first line names the problem.
+- **Short lines with rhythm:** one visual idea per line, mostly 5–9 words. Raise the stakes fast in the middle: each line must make the next one worse or stranger.
+- **A concrete ending that pays off the premise:** the last line closes the premise from line 1 (a payoff, a reversal, a reaction on screen). If it is a joke, the last line is the punchline and the picture shows the reaction. Never a cut-off moment or an open question, unless the person asks for a part 2.
+- **Constant visible action:** every line has something happening on screen (a move, a prop, a reaction). No filler lines that only explain.
+- **Energy references:** the pace of short viral Roblox storytelling (quick dialogue, action every beat, no padding). Don't copy lines or names from any channel; take only the rhythm.
