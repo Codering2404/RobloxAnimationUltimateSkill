@@ -5,7 +5,7 @@ description: Use when someone asks to make a Roblox short, a Roblox story video 
 
 # Roblox shorts (version 4.0)
 
-A vertical story short in a blocky game world: block avatars with pixel faces that lip-sync, a world that is different every time (suburb, meadow, town square, shop street, rooms, or a place built from a free 3D kit), people walking and cars driving, word captions, a kid's voice, music and sound effects. Everything is drawn in code by the three.js engine in `template/`. The person needs no Roblox Studio, no Blender and no coding.
+A vertical story short in a blocky game world: block avatars with pixel faces that lip-sync, a world that is different every time (suburb, meadow, town square, shop street, rooms, or a place built from a free 3D kit), people walking and cars driving, word captions, a kid's voice, music and sound effects. Everything is drawn in code by the three.js engine in this skill's root folder. The person needs no Roblox Studio, no Blender and no coding.
 
 This skill is complete on its own: it sets up everything it needs, it does the voice itself (`voice.mjs`) and it renders itself (`render.mjs`). Never search a marketplace, install other skills or use the computer's built-in voices for it.
 
@@ -72,4 +72,4 @@ Do the steps in order. A step marked **STOP** ends your turn: show the thing, as
 - `docs/engagement-loop.md`: the series method (premise, claim and proof, rival, comment call).
 - `models/custom/catalog.json`: the person's own `.glb` models (id, file, type, height in studs for characters, scale, front `+z`). Read it before any free-model search.
 - `docs/api.md`: the index of the engine's API. The topics are in `docs/api/` (characters, worlds, models, kits and the place plan, camera and frame check, story.json, props): read only the file you need.
-- `template/`: the workspace: `setup.mjs`, `voice.mjs`, `mouth.mjs`, `render.mjs`, `pf.mjs`, the engine, `lib/blocky/`, music and sound effects, textures, fonts, the example `scenes/balloons.js` + `story.json`, `install/node.sh|ps1`.
+- Engine files (the workspace is built from them): `setup.mjs`, `voice.mjs`, `mouth.mjs`, `render.mjs`, `pf.mjs`, the engine, `lib/blocky/`, music and sound effects, textures, fonts, the example `scenes/balloons.js` + `story.json`, `install/node.sh|ps1`.

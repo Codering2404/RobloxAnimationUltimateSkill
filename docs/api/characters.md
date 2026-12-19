@@ -5,7 +5,7 @@
 **Square characters (version 4.0 rule).** Heads, torsos, arms and legs are rectangular blocks with sharp edges, the classic blocky rig: `BoxGeometry`, no bevel (`round: 0`). Never a `SphereGeometry`, `CylinderGeometry` or `CapsuleGeometry` on a body or a head (hats, hair and accessories follow the same look where the kit allows). Any character code that uses rounded edges or round parts is changed to match.
 Engine state: the current rig still has rounded bodies (`round` 0.12–0.4 in the body presets of `classic.js`), a lathe head (`headGeometry`) and cylinder limbs in `char.js`. Changing them changes every character's look, so it is made as one checked change: stills before and after, then approval. Until then, new presets and new parts follow the rule (no `round` above 0, no new round body part).
 
-**Faces come from the face pack** (`template/faces/`, the Narrow Animation Face Pack, used with permission): every name in `CLASSIC_FACES` (smile, happy, grin, shock, scream, angry, cool, love, worried, sad, cry, smirk, ...) is drawn from its eyes, mouth and overlay (blush, tears), and lip-sync uses its talking mouths. `globalThis.FK_PIXEL_FACES = true` brings back the old drawn faces.
+**Faces come from the face pack** (`faces/`, the Narrow Animation Face Pack, used with permission): every name in `CLASSIC_FACES` (smile, happy, grin, shock, scream, angry, cool, love, worried, sad, cry, smirk, ...) is drawn from its eyes, mouth and overlay (blush, tears), and lip-sync uses its talking mouths. `globalThis.FK_PIXEL_FACES = true` brings back the old drawn faces.
 
 
 **Before either search (Polyfork or Shuriken), read `models/custom/catalog.json`** and use a local `.glb` when one fits (see "Local models first" below).

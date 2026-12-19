@@ -52,53 +52,53 @@ Renamed from the Robloxassetsforanimations repo. The original names are kept her
 | gargantua_the_black_hole.glb | models/custom/props/prop_black_hole_gargantua.glb |
 | a320_overhead_panel.glb | models/custom/props/prop_a320_overhead_panel.glb |
 | sci-fi_platform.zip (sci-fi_platform.glb) | models/custom/environments/env_sci_fi_platform.glb |
-| Angry Gesture.fbx | animations/mixamo/anim_angry_gesture.fbx |
-| Angry.fbx | animations/mixamo/anim_angry.fbx |
-| Baseball Hit.fbx | animations/mixamo/anim_baseball_hit.fbx |
-| Being Strangled.fbx | animations/mixamo/anim_being_strangled.fbx |
-| Capoeira.fbx | animations/mixamo/anim_capoeira.fbx |
-| Clapping.fbx | animations/mixamo/anim_clapping.fbx |
-| Climbing Ladder.fbx | animations/mixamo/anim_climbing_ladder.fbx |
-| Climbing.fbx | animations/mixamo/anim_climbing.fbx |
-| Defeated.fbx | animations/mixamo/anim_defeated.fbx |
-| Dismissing Gesture.fbx | animations/mixamo/anim_dismissing_gesture.fbx |
-| Dodging.fbx | animations/mixamo/anim_dodging.fbx |
-| Drinking.fbx | animations/mixamo/anim_drinking.fbx |
-| Dying (1).fbx | animations/mixamo/anim_dying_2.fbx |
-| Dying.fbx | animations/mixamo/anim_dying.fbx |
-| Falling.fbx | animations/mixamo/anim_falling.fbx |
-| Female Walk.fbx | animations/mixamo/anim_female_walk.fbx |
-| Fireball.fbx | animations/mixamo/anim_fireball.fbx |
-| Floating.fbx | animations/mixamo/anim_floating.fbx |
-| Gaming.fbx | animations/mixamo/anim_gaming.fbx |
-| Hand Raising.fbx | animations/mixamo/anim_hand_raising.fbx |
-| Hanging Idle.fbx | animations/mixamo/anim_hanging_idle.fbx |
-| Jogging With Box.fbx | animations/mixamo/anim_jogging_with_box.fbx |
-| Jump.fbx | animations/mixamo/anim_jump.fbx |
-| Jumping Down.fbx | animations/mixamo/anim_jumping_down.fbx |
-| Kiss.fbx | animations/mixamo/anim_kiss.fbx |
-| Low Crawl.fbx | animations/mixamo/anim_low_crawl.fbx |
-| Lying Down.fbx | animations/mixamo/anim_lying_down.fbx |
-| Old Man Walk.fbx | animations/mixamo/anim_old_man_walk.fbx |
-| Pointing Forward.fbx | animations/mixamo/anim_pointing_forward.fbx |
-| Praying.fbx | animations/mixamo/anim_praying.fbx |
-| Punching.fbx | animations/mixamo/anim_punching.fbx |
-| Push.fbx | animations/mixamo/anim_push.fbx |
-| Quick Roll To Run.fbx | animations/mixamo/anim_quick_roll_to_run.fbx |
-| Rumba Dancing.fbx | animations/mixamo/anim_rumba_dancing.fbx |
-| Shoved Reaction With Spin.fbx | animations/mixamo/anim_shoved_reaction_with_spin.fbx |
-| Silly Dancing.fbx | animations/mixamo/anim_silly_dancing.fbx |
-| Sitting Laughing.fbx | animations/mixamo/anim_sitting_laughing.fbx |
-| Sitting Thumbs Up.fbx | animations/mixamo/anim_sitting_thumbs_up.fbx |
-| Sitting.fbx | animations/mixamo/anim_sitting.fbx |
-| Smash.fbx | animations/mixamo/anim_smash.fbx |
-| Stable Sword Outward Slash.fbx | animations/mixamo/anim_stable_sword_outward_slash.fbx |
-| Swagger Walk.fbx | animations/mixamo/anim_swagger_walk.fbx |
-| Swimming.fbx | animations/mixamo/anim_swimming.fbx |
-| Swinging.fbx | animations/mixamo/anim_swinging.fbx |
-| Sword Fight One.fbx | animations/mixamo/anim_sword_fight_one.fbx |
-| Taunt.fbx | animations/mixamo/anim_taunt.fbx |
-| Telling A Secret.fbx | animations/mixamo/anim_telling_a_secret.fbx |
-| Thankful.fbx | animations/mixamo/anim_thankful.fbx |
-| Throw.fbx | animations/mixamo/anim_throw.fbx |
-| Zombie Punching.fbx | animations/mixamo/anim_zombie_punching.fbx |
+| Angry Gesture.fbx | animations/mixamo/anim_angry_gesture-Convertir.fbx |
+| Angry.fbx | animations/mixamo/anim_angry-Convertir.fbx |
+| Baseball Hit.fbx | animations/mixamo/anim_baseball_hit-Convertir.fbx |
+| Being Strangled.fbx | animations/mixamo/anim_being_strangled-Convertir.fbx |
+| Capoeira.fbx | animations/mixamo/anim_capoeira-Convertir.fbx |
+| Clapping.fbx | animations/mixamo/anim_clapping-Convertir.fbx |
+| Climbing Ladder.fbx | animations/mixamo/anim_climbing_ladder-Convertir.fbx |
+| Climbing.fbx | animations/mixamo/anim_climbing-Convertir.fbx |
+| Defeated.fbx | animations/mixamo/anim_defeated-Convertir.fbx |
+| Dismissing Gesture.fbx | animations/mixamo/anim_dismissing_gesture-Convertir.fbx |
+| Dodging.fbx | animations/mixamo/anim_dodging-Convertir.fbx |
+| Drinking.fbx | animations/mixamo/anim_drinking-Convertir.fbx |
+| Dying (1).fbx | animations/mixamo/anim_dying_2-Convertir.fbx |
+| Dying.fbx | animations/mixamo/anim_dying-Convertir.fbx |
+| Falling.fbx | animations/mixamo/anim_falling-Convertir.fbx |
+| Female Walk.fbx | animations/mixamo/anim_female_walk-Convertir.fbx |
+| Fireball.fbx | animations/mixamo/anim_fireball-Convertir.fbx |
+| Floating.fbx | animations/mixamo/anim_floating-Convertir.fbx |
+| Gaming.fbx | animations/mixamo/anim_gaming-Convertir.fbx |
+| Hand Raising.fbx | animations/mixamo/anim_hand_raising-Convertir.fbx |
+| Hanging Idle.fbx | animations/mixamo/anim_hanging_idle-Convertir.fbx |
+| Jogging With Box.fbx | animations/mixamo/anim_jogging_with_box-Convertir.fbx |
+| Jump.fbx | animations/mixamo/anim_jump-Convertir.fbx |
+| Jumping Down.fbx | animations/mixamo/anim_jumping_down-Convertir.fbx |
+| Kiss.fbx | animations/mixamo/anim_kiss-Convertir.fbx |
+| Low Crawl.fbx | animations/mixamo/anim_low_crawl-Convertir.fbx |
+| Lying Down.fbx | animations/mixamo/anim_lying_down-Convertir.fbx |
+| Old Man Walk.fbx | animations/mixamo/anim_old_man_walk-Convertir.fbx |
+| Pointing Forward.fbx | animations/mixamo/anim_pointing_forward-Convertir.fbx |
+| Praying.fbx | animations/mixamo/anim_praying-Convertir.fbx |
+| Punching.fbx | animations/mixamo/anim_punching-Convertir.fbx |
+| Push.fbx | animations/mixamo/anim_push-Convertir.fbx |
+| Quick Roll To Run.fbx | animations/mixamo/anim_quick_roll_to_run-Convertir.fbx |
+| Rumba Dancing.fbx | animations/mixamo/anim_rumba_dancing-Convertir.fbx |
+| Shoved Reaction With Spin.fbx | animations/mixamo/anim_shoved_reaction_with_spin-Convertir.fbx |
+| Silly Dancing.fbx | animations/mixamo/anim_silly_dancing-Convertir.fbx |
+| Sitting Laughing.fbx | animations/mixamo/anim_sitting_laughing-Convertir.fbx |
+| Sitting Thumbs Up.fbx | animations/mixamo/anim_sitting_thumbs_up-Convertir.fbx |
+| Sitting.fbx | animations/mixamo/anim_sitting-Convertir.fbx |
+| Smash.fbx | animations/mixamo/anim_smash-Convertir.fbx |
+| Stable Sword Outward Slash.fbx | animations/mixamo/anim_stable_sword_outward_slash-Convertir.fbx |
+| Swagger Walk.fbx | animations/mixamo/anim_swagger_walk-Convertir.fbx |
+| Swimming.fbx | animations/mixamo/anim_swimming-Convertir.fbx |
+| Swinging.fbx | animations/mixamo/anim_swinging-Convertir.fbx |
+| Sword Fight One.fbx | animations/mixamo/anim_sword_fight_one-Convertir.fbx |
+| Taunt.fbx | animations/mixamo/anim_taunt-Convertir.fbx |
+| Telling A Secret.fbx | animations/mixamo/anim_telling_a_secret-Convertir.fbx |
+| Thankful.fbx | animations/mixamo/anim_thankful-Convertir.fbx |
+| Throw.fbx | animations/mixamo/anim_throw-Convertir.fbx |
+| Zombie Punching.fbx | animations/mixamo/anim_zombie_punching-Convertir.fbx |

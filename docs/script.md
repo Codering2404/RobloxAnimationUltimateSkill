@@ -149,4 +149,4 @@ Then stop. The person reads and edits the script before any voice or video is ma
 
 ## Example
 
-The example video's script (`template/story.json`, balloons from laughing) is the first third of a story written with this method.
+The example video's script (`story.json` in the skill folder, balloons from laughing) is the first third of a story written with this method.
