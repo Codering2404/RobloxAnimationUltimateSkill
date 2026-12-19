@@ -2,7 +2,7 @@
 
 ### 7. Render (STOP)
 
-**Ask where to render first (one message, before any render):**
+**BLOCKING: ask where to render first, before any `render.mjs video` (deliver the stills first):**
 - **a) On your own computer (PowerShell on Windows, Terminal on Mac):** recommended if the computer has a dedicated graphics card. It's free and faster. Run the commands below from the `roblox-shorts` folder.
 - **b) In Manus (cloud):** the same commands run in the Manus sandbox, from the project folder. It draws on CPU, so it can take much longer and use the account's credits. Tell them that before starting. The video file and the stills are then delivered as files from the sandbox; say where they are in the sandbox, not on their computer.
 Whichever they pick, the commands are the same: `node render.mjs check`, then `node render.mjs video`.

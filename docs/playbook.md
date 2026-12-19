@@ -54,8 +54,8 @@ Learn the structure. Never reuse a joke, a line or a character from someone else
 
 ## 6. Things carry the story
 - "X happened to an object" → an insert shot of the object alone, 0.6–1.5 s (`d.allowEmpty()`).
-- The punch word of a comeback → a literal insert that proves it (`d.insert('clock' | 'phone' | 'note')`). No sign cards: a sign is a prop someone holds.
-- A silent character "speaks" with a held sign. Phone calls, test papers and name tags are cards.
+- The punch word of a comeback → a literal insert that proves it (a real prop: a clock, a phone, a note the person holds).
+- A silent character "speaks" with a held sign. Phone calls, test papers and name tags are props, not text on screen.
 - Every thing a line names is in the picture when it is named.
 
 ## 7. Effects come from the words, only when the words call for them
@@ -96,9 +96,8 @@ Measured on a 70-second "In this town" story (59 shots, a 7-place mystery that e
 - **Series hook:** a title card for the first 2–3 s (`d.title('THE FINISH LINE', 'PART 1')`) and an end card in the
   last 1.5 s (`d.end('PART 2', "FOLLOW SO YOU DON'T MISS IT")`). Put `"title"`, `"part"` and `"next"` in story.json and
   the scene generator adds them.
-- **Cards carry facts:** a name tag when someone is introduced (`d.tag(c, 'MRS. PIKE', 'since 1994')`, or `"tag":
-  "MRS. PIKE | since 1994"` on the cast entry), glowing labels for times and counts (`d.label('EVERY NIGHT AT',
-  '11:58')`, `d.label('PILES', '212')`), and an insert of the thing that proves the story (a plaque, a number).
+- **Props carry facts:** a name tag when someone is introduced (`d.tag(c, 'MRS. PIKE', 'since 1994')`, or `"tag":
+  "MRS. PIKE | since 1994"` on the cast entry), a number or a count written on a real prop (a plaque, a calendar), shown as an insert of that prop.
 - **Lit night is fine for a mystery:** streetlights, warm windows, a sunset. Never a flat dark picture.
 
 ## 11. Characters that look real
