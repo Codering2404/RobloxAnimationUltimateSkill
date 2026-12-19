@@ -1,0 +1,48 @@
+line 1 at the shop street: "In this town, every time you laugh, a balloon pops out of yo"
+  people: (no blocking)
+  things: red balloon down (man)
+line 2 at the shop street: "A giggle makes one the size of a grape."
+  people: (no blocking)
+  things: red balloon down (man); yellow balloon down (pia)
+line 3 at the shop street: "A real laugh makes one big enough to lift you off the floor."
+  people: (no blocking)
+  things: red balloon down (man); yellow balloon down (pia)
+line 4 at the classroom: "Last year, our teacher laughed at her own joke and spent mat"
+  people: (no blocking)
+  things: (none)
+line 5 at the shop street: "So nobody here laughs."
+  people: (no blocking)
+  things: red balloon down (man); yellow balloon down (pia)
+line 6 at the cinema: "The cinema only shows documentaries."
+  people: (no blocking)
+  things: cinema sign down (man)
+line 7 at the classroom: "Every classroom has a net."
+  people: (no blocking)
+  things: net down (k2)
+line 8 at the shop street: "And me? I'm the most serious kid in school."
+  people: (no blocking)
+  things: red balloon down (man); yellow balloon down (pia)
+line 9 at the shop street: "I have not laughed in 3 years."
+  people: (no blocking)
+  things: red balloon down (man); yellow balloon down (pia)
+line 10 at the shop street: "My little sister Pia laughs at everything."
+  people: (no blocking)
+  things: red balloon down (man); yellow balloon down (pia)
+line 11 at the shop street: "Spoons. Pigeons. The word "pudding.""
+  people: (no blocking)
+  things: red balloon down (man); yellow balloon down (pia); spoon down (undefined); pigeon down (undefined); pudding sign down (undefined)
+line 12 at the shop street: "I pull her down by the ankle about 6 times a day."
+  people: (no blocking)
+  things: red balloon down (man); yellow balloon down (pia); spoon down (undefined); pigeon down (undefined); pudding sign down (undefined)
+line 13 at the shop street: "Then, on Saturday, a pigeon stole a man's hat."
+  people: (no blocking)
+  things: red balloon down (man); yellow balloon down (pia); spoon down (undefined); pigeon down (undefined); pudding sign down (undefined)
+line 14 at the clock tower: "Pia laughed so hard she went up past the roofs and got stuck"
+  people: (no blocking)
+  things: (none)
+line 15 at the clock tower: ""Our ladder is 60 feet," the fire chief said."
+  people: (no blocking)
+  things: ladder down (chief)
+line 16 at the clock tower: ""She's at 200.""
+  people: (no blocking)
+  things: ladder down (chief); clock down (pia)
