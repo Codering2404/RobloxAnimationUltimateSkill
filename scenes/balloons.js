@@ -25,7 +25,7 @@ export default {
     // cinema at x = -200
     const ci = new T.Group(); ci.position.set(-200, 0, 0); scene.add(ci)
     box(ci, 30, 0.2, 30, '#2a2030', 0, 0.1, 0); box(ci, 30, 16, 0.4, '#1c1622', 0, 8, -12); for (const s of [-1, 1]) box(ci, 0.4, 16, 30, '#1c1622', s * 15, 8, 0)
-    const sc = sign('A DOCUMENTARY\nABOUT SNAILS\nPART 7', 20, 9, '#e9e4d4', '#222', 110); sc.position.set(0, 8.5, -11.7); ci.add(sc)
+
     for (const z of [3.2, 8.2, -1.8]) for (let i = -3; i <= 3; i++) box(ci, 3, 3.4, 0.6, '#7d1f2a', i * 3.6, 1.9, z)
     const glow = new T.PointLight('#fff1d0', 260, 60); glow.position.set(0, 8, -6); ci.add(glow)
     // clock tower in the town

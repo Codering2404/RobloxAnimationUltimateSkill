@@ -577,14 +577,24 @@
       {
         "shape": "ball",
         "color": "red",
-        "size": 2
+        "size": 2,
+        "at": [
+          0,
+          4.6,
+          0
+        ]
       }
     ],
     "yellow balloon": [
       {
         "shape": "ball",
         "color": "yellow",
-        "size": 2
+        "size": 2,
+        "at": [
+          0,
+          4.6,
+          0
+        ]
       }
     ],
     "cinema sign": [
