@@ -1,0 +1,7 @@
+# Render (step 7)
+
+### 7. Render (STOP)
+
+`node render.mjs video`. It first checks every frame without drawing (seconds), refuses while any frame has a `CLIP` problem and prints `CLIP at <time> (beat N): …`: fix those and run it again. Then it prints `ESTIMATE: about N minutes from now to finish this video on this computer` and draws, printing the time left. **Tell the person that estimate before you wait.** Over 15 minutes, offer the choice in one message: 1. full quality (1080, as estimated); 2. **faster: `--res 720`** (the whole video at 720×1280, about a third faster, looks almost the same on a phone); 3. a quick look first with `--draft` (half the frames). `--res 540` is the fastest and visibly softer. Stop the running render, then run again with their choice. **If the render is stopped for any reason** (your command timed out, the session restarted, the computer slept), run the same command again: it carries on from the last finished 10 seconds, it never starts over. Never tell the person a render was lost. It ends with `The video is here: <full path>`: give the person that exact path and ask what to change. For a quick look first, `node render.mjs video --draft` draws half the frames. To change one part, edit only that line's block and render again. You can't see motion or hear sound: tell them to watch and listen once.
+
+Optional live view: `node render.mjs preview` (start it in the background); the person opens the printed address and clicks to play with sound.
