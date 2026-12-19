@@ -199,12 +199,12 @@
       "shots": [
         {
           "on": 0,
-          "frame": "face",
+          "frame": "wide",
           "who": [
             "man"
           ],
-          "does": "Man stares at the camera, arms folded",
-          "face": "neutral"
+          "face": "neutral",
+          "does": "Man stands at the shop street, arms folded, staring at the camera"
         }
       ]
     },
@@ -245,20 +245,13 @@
       "shots": [
         {
           "on": 0,
-          "frame": "medium",
+          "frame": "wide",
           "who": [
             "k2",
             "k3"
           ],
-          "does": "Two classmates look up at the ceiling",
-          "face": "oh"
-        },
-        {
-          "on": "net",
-          "frame": "insert",
-          "who": "thing",
-          "does": "A white net stretches across the classroom ceiling",
-          "thing": "net"
+          "face": "oh",
+          "does": "Two classmates look up at the ceiling"
         }
       ]
     },
@@ -271,12 +264,12 @@
       "shots": [
         {
           "on": 0,
-          "frame": "medium",
+          "frame": "wide",
           "who": [
             "kid"
           ],
-          "does": "Kid folds arms, glaring at the camera",
-          "face": "cool"
+          "face": "cool",
+          "does": "Kid folds arms in the street, glaring at the camera"
         },
         {
           "on": "serious",
@@ -284,8 +277,17 @@
           "who": [
             "kid"
           ],
-          "does": "Kid's eyes narrow, deadpan",
-          "face": "neutral"
+          "face": "neutral",
+          "does": "Kid's eyes narrow, deadpan"
+        },
+        {
+          "on": "serious",
+          "frame": "medium",
+          "who": [
+            "kid"
+          ],
+          "face": "smirk",
+          "does": "Kid nods once, dead serious"
         }
       ]
     },
@@ -360,7 +362,7 @@
         },
         {
           "on": "pigeons",
-          "frame": "insert",
+          "frame": "top",
           "who": "thing",
           "does": "A pigeon flaps past the camera",
           "thing": "pigeon"
@@ -437,7 +439,7 @@
         },
         {
           "on": "stole",
-          "frame": "medium",
+          "frame": "wide",
           "who": [
             "man"
           ],
@@ -455,7 +457,7 @@
       "shots": [
         {
           "on": 0,
-          "frame": "medium",
+          "frame": "wide",
           "who": [
             "pia"
           ],
@@ -520,17 +522,8 @@
           "who": [
             "pia"
           ],
-          "does": "Pia at the top of the clock tower, arms flailing",
-          "face": "scared"
-        },
-        {
-          "on": "200",
-          "frame": "face",
-          "who": [
-            "pia"
-          ],
-          "does": "Close-up on Pia's wide eyes",
-          "face": "scared"
+          "face": "scared",
+          "does": "Pia at the top of the clock tower, arms flailing"
         }
       ]
     }
