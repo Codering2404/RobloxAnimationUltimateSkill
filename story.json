@@ -367,12 +367,14 @@
       "shots": [
         {
           "on": 0,
-          "frame": "insert",
-          "who": "thing",
-          "does": "A spoon floats out of a balloon",
-          "thing": "spoon",
-          "owner": "pia",
+          "frame": "medium",
+          "who": [
+            "pia"
+          ],
+          "face": "happy",
+          "does": "Pia holds a spoon up to the camera and grins",
           "has": [
+            "spoon",
             {
               "thing": "red balloon",
               "gone": true
@@ -381,11 +383,14 @@
         },
         {
           "on": "pigeons",
-          "frame": "top",
-          "who": "thing",
-          "does": "A pigeon flaps past the camera",
-          "thing": "pigeon",
+          "frame": "medium",
+          "who": [
+            "pia"
+          ],
+          "face": "surprised",
+          "does": "Pia ducks as a grey pigeon flaps past her",
           "has": [
+            "pigeon",
             {
               "thing": "yellow balloon",
               "gone": true
@@ -394,11 +399,15 @@
         },
         {
           "on": "pudding",
-          "frame": "insert",
-          "who": "thing",
-          "does": "A sign: PUDDING",
-          "thing": "pudding sign",
-          "text": "PUDDING"
+          "frame": "medium",
+          "who": [
+            "pia"
+          ],
+          "face": "happy",
+          "does": "Pia points at the pudding sign and nods",
+          "has": [
+            "pudding sign"
+          ]
         }
       ]
     },
@@ -656,14 +665,14 @@
       {
         "shape": "box",
         "color": "grey",
-        "size": 1
+        "size": 2.5
       }
     ],
     "pudding sign": [
       {
         "shape": "box",
         "color": "white",
-        "size": 1
+        "size": 3
       }
     ],
     "ladder": [
@@ -671,6 +680,13 @@
         "shape": "stick",
         "color": "grey",
         "size": 6
+      }
+    ],
+    "spoon": [
+      {
+        "shape": "stick",
+        "color": "silver",
+        "size": 2
       }
     ]
   }
