@@ -371,14 +371,26 @@
           "who": "thing",
           "does": "A spoon floats out of a balloon",
           "thing": "spoon",
-          "owner": "pia"
+          "owner": "pia",
+          "has": [
+            {
+              "thing": "red balloon",
+              "gone": true
+            }
+          ]
         },
         {
           "on": "pigeons",
           "frame": "top",
           "who": "thing",
           "does": "A pigeon flaps past the camera",
-          "thing": "pigeon"
+          "thing": "pigeon",
+          "has": [
+            {
+              "thing": "yellow balloon",
+              "gone": true
+            }
+          ]
         },
         {
           "on": "pudding",
