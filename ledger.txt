@@ -27,16 +27,16 @@ line 9 at the shop street: "I have not laughed in 3 years."
   things: red balloon down (man); yellow balloon down (pia); dancer down (man)
 line 10 at the shop street: "My little sister Pia laughs at everything."
   people: (no blocking)
-  things: red balloon down (man); yellow balloon down (pia); dancer down (man)
+  things: red balloon down (man); yellow balloon down (pia); dancer GONE
 line 11 at the shop street: "Spoons. Pigeons. The word "pudding.""
   people: (no blocking)
-  things: red balloon down (man); yellow balloon down (pia); dancer down (man); spoon down (undefined); pudding sign down (undefined)
+  things: red balloon down (man); yellow balloon down (pia); dancer GONE; spoon down (undefined); pudding sign down (undefined)
 line 12 at the shop street: "I pull her down by the ankle about 6 times a day."
   people: (no blocking)
-  things: red balloon down (man); yellow balloon down (pia); dancer down (man); spoon down (undefined); pudding sign down (undefined)
+  things: red balloon down (man); yellow balloon down (pia); dancer GONE; spoon down (undefined); pudding sign down (undefined)
 line 13 at the shop street: "Then, on Saturday, a pigeon stole a man's hat."
   people: (no blocking)
-  things: red balloon down (man); yellow balloon down (pia); dancer down (man); spoon down (undefined); pudding sign down (undefined)
+  things: red balloon down (man); yellow balloon down (pia); dancer GONE; spoon down (undefined); pudding sign down (undefined)
 line 14 at the clock tower: "Pia laughed so hard she went up past the roofs and got stuck"
   people: (no blocking)
   things: (none)

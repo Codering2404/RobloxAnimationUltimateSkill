@@ -355,6 +355,7 @@
           "has": [
             {
               "thing": "dancer",
+              "model": "char_x_bot",
               "gone": true
             }
           ]
