@@ -318,21 +318,12 @@
         },
         {
           "on": "3",
-          "frame": "wide",
+          "frame": "medium",
           "who": [
             "man"
           ],
           "does": "Man walks by, head bobbing, big smile",
-          "face": "happy",
-          "has": [
-            {
-              "thing": "dancer",
-              "model": "char_x_bot",
-              "clip": "pointing_forward",
-              "height": 5.2,
-              "hold": false
-            }
-          ]
+          "face": "happy"
         }
       ]
     },
@@ -351,14 +342,7 @@
             "man"
           ],
           "does": "Pia laughs, rocking side to side",
-          "face": "happy",
-          "has": [
-            {
-              "thing": "dancer",
-              "model": "char_x_bot",
-              "gone": true
-            }
-          ]
+          "face": "happy"
         },
         {
           "on": "everything",
