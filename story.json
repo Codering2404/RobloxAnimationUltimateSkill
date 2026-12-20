@@ -50,7 +50,7 @@
     },
     {
       "name": "the cinema",
-      "build": "building:cinema:hall",
+      "build": "building:cinema:lobby",
       "lines": [
         6
       ],
@@ -58,7 +58,7 @@
     },
     {
       "name": "the clock tower",
-      "build": "building:tower:stairs",
+      "build": "building:tower:office",
       "lines": [
         "14-16"
       ],
@@ -324,7 +324,15 @@
           ],
           "does": "Man walks by, head bobbing, big smile",
           "face": "happy",
-          "has": [{ "thing": "dancer", "model": "char_x_bot", "clip": "pointing_forward", "height": 5.2, "hold": false }]
+          "has": [
+            {
+              "thing": "dancer",
+              "model": "char_x_bot",
+              "clip": "pointing_forward",
+              "height": 5.2,
+              "hold": false
+            }
+          ]
         }
       ]
     },
@@ -344,7 +352,12 @@
           ],
           "does": "Pia laughs, rocking side to side",
           "face": "happy",
-          "has": [{ "thing": "dancer", "gone": true }]
+          "has": [
+            {
+              "thing": "dancer",
+              "gone": true
+            }
+          ]
         },
         {
           "on": "everything",
