@@ -314,17 +314,17 @@
             "kid"
           ],
           "does": "Kid's deadpan stare at the camera",
-          "face": "neutral",
-          "has": [{ "thing": "dancer", "model": "char_x_bot", "clip": "pointing_forward", "hold": false }]
+          "face": "neutral"
         },
         {
           "on": "3",
-          "frame": "medium",
+          "frame": "wide",
           "who": [
             "man"
           ],
           "does": "Man walks by, head bobbing, big smile",
-          "face": "happy"
+          "face": "happy",
+          "has": [{ "thing": "dancer", "model": "char_x_bot", "clip": "pointing_forward", "height": 5.2, "hold": false }]
         }
       ]
     },
@@ -343,7 +343,8 @@
             "man"
           ],
           "does": "Pia laughs, rocking side to side",
-          "face": "happy"
+          "face": "happy",
+          "has": [{ "thing": "dancer", "gone": true }]
         },
         {
           "on": "everything",
